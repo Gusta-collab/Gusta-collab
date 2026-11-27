@@ -50,9 +50,3 @@
 
 </div>
 
----
-
-<div align="center">
-  <img src="https://komarev.com/ghpvc/?username=Gusta-collab&color=00d4ff&style=flat-square&label=Visitantes"/>
-</div>
-```
