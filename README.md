@@ -37,23 +37,6 @@
 
 ---
 
-# 🎯 Conhecimentos
-
-```txt
-✔ Programação Orientada a Objetos (POO)
-✔ CRUD e manipulação de dados
-✔ APIs REST
-✔ Manipulação de arquivos TXT e JSON
-✔ SQL Server e SQLite
-✔ Clean Code
-✔ Padrão MVC
-✔ Versionamento com Git/GitHub
-✔ Desenvolvimento Desktop
-✔ Suporte Técnico e Infraestrutura
-```
-
----
-
 # 📫 Vamos Conectar?
 
 <div align="center">
