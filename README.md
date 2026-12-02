@@ -19,21 +19,18 @@
 
 ---
 
+# Gustavo Ferreira — Desenvolvedor .NET
 
+Construo aplicações e automações que resolvem problema real de operação.
+Venho do suporte técnico — entendo o problema antes de abrir o editor.
 
-##  Analista de TI | Área Fiscal & Tecnologia
+Stack: C# / .NET · SQL Server · Python · Selenium · Docker
+Foco: backend .NET (APIs, filas, arquitetura) e automação de processos.
 
-> Atualmente trabalhando na Ex Soluções Tributárias, empresa voltada para recuperação de créditos tributários e soluções fiscais estratégicas.
-
-### 🔹 Principais atividades
-
-| Área                   | Atividades                                        |
-| ---------------------- | ------------------------------------------------- |
-| 💻 Desenvolvimento     | Aplicações desktop em C#/.NET e sistemas internos |
-| 🖥️ Suporte Técnico    | Help desk, manutenção e atendimento aos usuários  |
-| 🌐 Infraestrutura      | Redes, acesso remoto e suporte operacional        |
-| 📑 Documentação Fiscal | Apoio em documentações SPED e processos fiscais   |
-| ⚙️ Automação           | Melhorias e otimização de processos internos      |
+## Projetos em destaque
+- Calculadora fiscal  - Regime singular, Simples nacional e gerar DANFSe
+- Automação Fiscal e-CAC — app Python (Selenium + CustomTkinter) que automatiza captação de documentos fiscais
+- Portfólio — eu.gustavu.com
 
 ---
 
