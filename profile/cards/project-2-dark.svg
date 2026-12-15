@@ -1,7 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="630" height="150" viewBox="0 0 630 150"><style>@media(prefers-reduced-motion:reduce){*{animation:none!important}}</style><rect width="630" height="150" rx="8" fill="#140A0B" stroke="#2E1A1C" stroke-width="1.5"/>
-<text x="22" y="36" font-family="monospace" font-size="15" fill="#FBF3EC" font-weight="bold">conversor-app</text>
-<text x="22" y="58" font-family="monospace" font-size="12" fill="#A98F8B">Conversor de arquivos em Python</text>
-<circle cx="22" cy="84" r="6" fill="#3572A5"/>
-<text x="34" y="89" font-family="monospace" font-size="12" fill="#A98F8B">Python</text>
-<rect x="100" y="74" width="82" height="22" rx="4" fill="#2E1A1C"/><text x="141" y="89" font-family="monospace" font-size="11" fill="#A98F8B" text-anchor="middle">#python</text><rect x="190" y="74" width="82" height="22" rx="4" fill="#2E1A1C"/><text x="231" y="89" font-family="monospace" font-size="11" fill="#A98F8B" text-anchor="middle">#tools</text>
-<text x="612" y="136" font-family="monospace" font-size="11" fill="#E1141A" text-anchor="end">↗ open</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="630" height="160" viewBox="0 0 630 160"><style>@media(prefers-reduced-motion:reduce){*{animation:none!important}}</style><rect width="630" height="160" rx="10" fill="#0d1117" stroke="#21262d" stroke-width="1.5"/>
+<text x="24" y="38" font-family="monospace" font-size="16" fill="#e6edf3" font-weight="bold">conversor-app</text>
+<text x="24" y="62" font-family="monospace" font-size="13" fill="#7d8590">Conversor de arquivos com interface gráfica em Python</text>
+<circle cx="24" cy="90" r="7" fill="#3572A5"/>
+<text x="38" y="95" font-family="monospace" font-size="13" fill="#7d8590">Python</text>
+<rect x="110" y="78" width="88" height="24" rx="4" fill="#21262d"/><text x="154" y="94" font-family="monospace" font-size="12" fill="#7d8590" text-anchor="middle">#python</text><rect x="206" y="78" width="88" height="24" rx="4" fill="#21262d"/><text x="250" y="94" font-family="monospace" font-size="12" fill="#7d8590" text-anchor="middle">#tools</text>
+<text x="610" y="144" font-family="monospace" font-size="12" fill="#26a641" text-anchor="end">↗ abrir</text></svg>

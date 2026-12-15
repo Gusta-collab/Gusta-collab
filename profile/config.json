@@ -10,37 +10,32 @@
     "learn: arquitetura de APIs e filas com .NET",
     "init: migrei do suporte técnico pro dev em 2024"
   ],
-  "stack": [
-    "csharp", "dotnet", "python", "sqlserver",
-    "selenium", "docker", "git", "github",
-    "visualstudiocode", "visualstudio", "postgresql", "linux"
-  ],
   "projects": [
     {
       "name": "SPEDautomacao",
       "url": "https://github.com/Gusta-collab/SPEDautomacao",
-      "description": "Automação fiscal SPED com Python",
+      "description": "Automação de documentos fiscais no e-CAC via Selenium",
       "language": "Python",
-      "tags": ["automation", "fiscal", "python"]
+      "tags": ["automation", "fiscal"]
     },
     {
       "name": "calculadora-fiscal",
       "url": "https://github.com/Gusta-collab/calculadora_fiscal",
-      "description": "Calcula regime tributário e gera DANFSe",
+      "description": "Calcula regime tributário e gera DANFSe automaticamente",
       "language": "Java",
       "tags": ["fiscal", "java"]
     },
     {
       "name": "conversor-app",
       "url": "https://github.com/Gusta-collab/conversor-app",
-      "description": "Conversor de arquivos em Python",
+      "description": "Conversor de arquivos com interface gráfica em Python",
       "language": "Python",
       "tags": ["python", "tools"]
     },
     {
       "name": "portifolio-dev",
       "url": "https://github.com/Gusta-collab/portifolio-dev",
-      "description": "Portfólio pessoal — eu.gustavu.com",
+      "description": "Meu portfólio pessoal — eu.gustavu.com",
       "language": "JavaScript",
       "tags": ["portfolio", "web"]
     }
@@ -53,20 +48,20 @@
   },
   "colors": {
     "dark": {
-      "card": "#140A0B",
-      "border": "#2E1A1C",
-      "text": "#FBF3EC",
-      "textSecondary": "#A98F8B",
-      "squares": ["#24100F","#5A0D12","#9A1218","#E1141A","#FF5A5E"],
-      "squareEmpty": "#1E0E0F"
+      "card": "#0d1117",
+      "border": "#21262d",
+      "text": "#e6edf3",
+      "sub": "#7d8590",
+      "sq": ["#0e2d1a","#0e4429","#006d32","#26a641","#39d353"],
+      "empty": "#161b22"
     },
     "light": {
-      "card": "#FBF3EC",
-      "border": "#EAD3CC",
-      "text": "#1E0B0C",
-      "textSecondary": "#7A5E5A",
-      "squares": ["#F1E2DD","#F7C6BF","#F08A80","#E1141A","#9A0B10"],
-      "squareEmpty": "#F5EAE6"
+      "card": "#ffffff",
+      "border": "#d0d7de",
+      "text": "#1f2328",
+      "sub": "#57606a",
+      "sq": ["#acf2bd","#6fdd8b","#40c463","#2ea043","#1a7f37"],
+      "empty": "#ebedf0"
     }
   }
 }
