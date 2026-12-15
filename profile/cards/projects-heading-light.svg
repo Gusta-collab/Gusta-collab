@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="60" viewBox="0 0 1280 60">
+<style>
+  @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+</style>
+<rect width="1280" height="60" rx="8" fill="#FBF3EC" stroke="#EAD3CC" stroke-width="1.5"/>
+<text x="40" y="38" font-family="monospace" font-size="16" fill="#7A5E5A">// projects</text>
+</svg>
