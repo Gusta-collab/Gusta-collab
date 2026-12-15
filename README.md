@@ -40,6 +40,15 @@
   <img src="profile/cards/commits-light.svg" alt="Animação de contribuições formando Gusta-collab" width="800">
 </picture>
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg">
+  <img src="profile/cards/streak-light.svg" alt="Contribuições no GitHub: 689 no período, 2 dias seguidos atualmente e recorde de 6 dias." width="800">
+</picture>
+
+**GitHub** · 94 commits · 0 pull requests · 0 issues · 0 estrelas · 7 repositórios
+
+**Linguagens** · Java 62% · Go 19% · JavaScript 9% · Python 6% · CSS 1% · HTML 1% · C# 1% · PowerShell 0%
+
 <a href="mailto:contato@gustavu.com"><picture>
   <source media="(prefers-color-scheme: dark)" srcset="profile/cards/contact-dark.svg">
   <img src="profile/cards/contact-light.svg" alt="Fale comigo" width="800">
