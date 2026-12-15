@@ -2,34 +2,39 @@
   "username": "Gusta-collab",
   "fullName": "Gustavo Alexandre",
   "role": "Desenvolvedor .NET & Automação",
+  "roleSite": "Desenvolvedor C#/.NET & Python",
   "roleShort": "Analista de TI / Dev. Desktop",
   "email": "gferreira.tech@gmail.com",
   "technologies": "C#/.NET · Python · Automação",
   "location": "Brasil",
   "projects": [
     {
-      "name": "SPEDautomacao",
+      "name": "Automação eCAC",
       "url": "https://github.com/Gusta-collab/SPEDautomacao",
-      "description": "Automação de documentos fiscais no e-CAC via Selenium",
-      "language": "Python"
+      "description": "Coleta e organização de documentos fiscais.",
+      "category": "AUTOMAÇÃO FISCAL",
+      "language": "Python · Selenium · Drive API"
     },
     {
-      "name": "calculadora-fiscal",
+      "name": "Extrator PGDAS",
       "url": "https://github.com/Gusta-collab/calculadora_fiscal",
-      "description": "Calcula regime tributário e gera DANFSe automaticamente",
-      "language": "Java"
+      "description": "Consulta e extração de declarações PGDAS-D.",
+      "category": "DOCUMENTOS FISCAIS",
+      "language": "Python · Selenium · PDF"
     },
     {
-      "name": "conversor-app",
+      "name": "Checklist Automático",
       "url": "https://github.com/Gusta-collab/conversor-app",
-      "description": "Conversor de arquivos com interface gráfica",
-      "language": "Python"
+      "description": "Registro e acompanhamento de equipamentos.",
+      "category": "APLICAÇÃO WINDOWS",
+      "language": "C# · Excel · Automação"
     },
     {
-      "name": "portifolio-dev",
+      "name": "Gerador de Laudos",
       "url": "https://github.com/Gusta-collab/portifolio-dev",
-      "description": "Site com meus projetos de desenvolvimento",
-      "language": "JavaScript"
+      "description": "Laudos técnicos a partir de dados de equipamentos.",
+      "category": "APLICAÇÃO WINDOWS",
+      "language": "C# · Excel · PDF"
     }
   ],
   "links": {
@@ -39,32 +44,32 @@
   },
   "colors": {
     "dark": {
-      "card": "#10182a",
-      "border": "#263a62",
-      "text": "#e6edf3",
-      "sub": "#9da7b3",
-      "accent": "#58a6ff",
+      "card": "#090909",
+      "border": "#282828",
+      "text": "#f4f4f4",
+      "sub": "#9c9c9c",
+      "accent": "#e6e6e6",
       "sq": [
-        "#163454",
-        "#1f5797",
-        "#388bfd",
-        "#79c0ff"
+        "#252525",
+        "#555555",
+        "#888888",
+        "#cfcfcf"
       ],
-      "empty": "#161f2d"
+      "empty": "#111111"
     },
     "light": {
-      "card": "#f6f8fa",
-      "border": "#0969da",
-      "text": "#1f2328",
-      "sub": "#57606a",
-      "accent": "#0969da",
+      "card": "#ffffff",
+      "border": "#e3e3e3",
+      "text": "#181818",
+      "sub": "#666666",
+      "accent": "#333333",
       "sq": [
-        "#b6e3ff",
-        "#80ccff",
-        "#218bff",
-        "#0550ae"
+        "#ebebeb",
+        "#b5b5b5",
+        "#777777",
+        "#333333"
       ],
-      "empty": "#e6edf5"
+      "empty": "#f0f0f0"
     }
   },
   "bio": "Desenvolvo aplicações Windows com C#/.NET e automações em Python. Meu trabalho está ligado a rotinas fiscais, documentos e processos internos.",
