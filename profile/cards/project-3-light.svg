@@ -1,7 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="630" height="160" viewBox="0 0 630 160"><style>@media(prefers-reduced-motion:reduce){*{animation:none!important}}</style><rect width="630" height="160" rx="10" fill="#ffffff" stroke="#d0d7de" stroke-width="1.5"/>
-<text x="24" y="38" font-family="monospace" font-size="16" fill="#1f2328" font-weight="bold">portifolio-dev</text>
-<text x="24" y="62" font-family="monospace" font-size="13" fill="#57606a">Meu portfólio pessoal — eu.gustavu.com</text>
-<circle cx="24" cy="90" r="7" fill="#f1e05a"/>
-<text x="38" y="95" font-family="monospace" font-size="13" fill="#57606a">JavaScript</text>
-<rect x="110" y="78" width="88" height="24" rx="4" fill="#d0d7de"/><text x="154" y="94" font-family="monospace" font-size="12" fill="#57606a" text-anchor="middle">#portfolio</text><rect x="206" y="78" width="88" height="24" rx="4" fill="#d0d7de"/><text x="250" y="94" font-family="monospace" font-size="12" fill="#57606a" text-anchor="middle">#web</text>
-<text x="610" y="144" font-family="monospace" font-size="12" fill="#2ea043" text-anchor="end">↗ abrir</text></svg>

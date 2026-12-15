@@ -1,67 +1,68 @@
 {
   "username": "Gusta-collab",
-  "name": "GUSTAVO",
   "fullName": "Gustavo Alexandre",
   "role": "Desenvolvedor .NET & Automação",
   "location": "Brasil",
-  "about": [
-    "build: automação fiscal e-CAC com Selenium + Python",
-    "feat: calculadora fiscal — Simples Nacional e DANFSe",
-    "learn: arquitetura de APIs e filas com .NET",
-    "init: migrei do suporte técnico pro dev em 2024"
-  ],
   "projects": [
     {
       "name": "SPEDautomacao",
       "url": "https://github.com/Gusta-collab/SPEDautomacao",
       "description": "Automação de documentos fiscais no e-CAC via Selenium",
-      "language": "Python",
-      "tags": ["automation", "fiscal"]
+      "language": "Python"
     },
     {
       "name": "calculadora-fiscal",
       "url": "https://github.com/Gusta-collab/calculadora_fiscal",
       "description": "Calcula regime tributário e gera DANFSe automaticamente",
-      "language": "Java",
-      "tags": ["fiscal", "java"]
+      "language": "Java"
     },
     {
       "name": "conversor-app",
       "url": "https://github.com/Gusta-collab/conversor-app",
-      "description": "Conversor de arquivos com interface gráfica em Python",
-      "language": "Python",
-      "tags": ["python", "tools"]
+      "description": "Conversor de arquivos com interface gráfica",
+      "language": "Python"
     },
     {
       "name": "portifolio-dev",
       "url": "https://github.com/Gusta-collab/portifolio-dev",
-      "description": "Meu portfólio pessoal — eu.gustavu.com",
-      "language": "JavaScript",
-      "tags": ["portfolio", "web"]
+      "description": "Site com meus projetos de desenvolvimento",
+      "language": "JavaScript"
     }
   ],
   "links": {
-    "github": "https://github.com/Gusta-collab",
     "site": "https://eu.gustavu.com",
     "email": "mailto:contato@gustavu.com",
     "linkedin": "https://linkedin.com/in/gustavoferreirati"
   },
   "colors": {
     "dark": {
-      "card": "#0d1117",
-      "border": "#21262d",
-      "text": "#e6edf3",
-      "sub": "#7d8590",
-      "sq": ["#0e2d1a","#0e4429","#006d32","#26a641","#39d353"],
-      "empty": "#161b22"
+      "card": "#101f18",
+      "border": "#345846",
+      "text": "#effaf2",
+      "sub": "#aec8b8",
+      "accent": "#82dda2",
+      "sq": [
+        "#246044",
+        "#37865a",
+        "#4fb576",
+        "#82dda2"
+      ],
+      "empty": "#20392b"
     },
     "light": {
-      "card": "#ffffff",
-      "border": "#d0d7de",
-      "text": "#1f2328",
-      "sub": "#57606a",
-      "sq": ["#acf2bd","#6fdd8b","#40c463","#2ea043","#1a7f37"],
-      "empty": "#ebedf0"
+      "card": "#f0f8f2",
+      "border": "#bdd8c5",
+      "text": "#132f20",
+      "sub": "#3b5d48",
+      "accent": "#176341",
+      "sq": [
+        "#aad8b7",
+        "#70b98a",
+        "#3a9461",
+        "#176341"
+      ],
+      "empty": "#e0ede3"
     }
-  }
+  },
+  "bio": "Comecei no suporte técnico e migrei para o desenvolvimento em 2024. Hoje trabalho com automação fiscal e estudo arquitetura de APIs e filas em .NET."
 }
