@@ -1,0 +1,72 @@
+{
+  "username": "Gusta-collab",
+  "name": "GUSTAVO",
+  "fullName": "Gustavo Alexandre",
+  "role": "Desenvolvedor .NET & Automação",
+  "location": "Brasil",
+  "about": [
+    "build: automação fiscal e-CAC com Selenium + Python",
+    "feat: calculadora fiscal — Simples Nacional e DANFSe",
+    "learn: arquitetura de APIs e filas com .NET",
+    "init: migrei do suporte técnico pro dev em 2024"
+  ],
+  "stack": [
+    "csharp", "dotnet", "python", "sqlserver",
+    "selenium", "docker", "git", "github",
+    "visualstudiocode", "visualstudio", "postgresql", "linux"
+  ],
+  "projects": [
+    {
+      "name": "SPEDautomacao",
+      "url": "https://github.com/Gusta-collab/SPEDautomacao",
+      "description": "Automação fiscal SPED com Python",
+      "language": "Python",
+      "tags": ["automation", "fiscal", "python"]
+    },
+    {
+      "name": "calculadora-fiscal",
+      "url": "https://github.com/Gusta-collab/calculadora_fiscal",
+      "description": "Calcula regime tributário e gera DANFSe",
+      "language": "Java",
+      "tags": ["fiscal", "java"]
+    },
+    {
+      "name": "conversor-app",
+      "url": "https://github.com/Gusta-collab/conversor-app",
+      "description": "Conversor de arquivos em Python",
+      "language": "Python",
+      "tags": ["python", "tools"]
+    },
+    {
+      "name": "portifolio-dev",
+      "url": "https://github.com/Gusta-collab/portifolio-dev",
+      "description": "Portfólio pessoal — eu.gustavu.com",
+      "language": "JavaScript",
+      "tags": ["portfolio", "web"]
+    }
+  ],
+  "links": {
+    "github": "https://github.com/Gusta-collab",
+    "site": "https://eu.gustavu.com",
+    "email": "mailto:contato@gustavu.com",
+    "linkedin": "https://linkedin.com/in/gustavoferreirati"
+  },
+  "colors": {
+    "dark": {
+      "card": "#140A0B",
+      "border": "#2E1A1C",
+      "text": "#FBF3EC",
+      "textSecondary": "#A98F8B",
+      "squares": ["#24100F","#5A0D12","#9A1218","#E1141A","#FF5A5E"],
+      "squareEmpty": "#1E0E0F"
+    },
+    "light": {
+      "card": "#FBF3EC",
+      "border": "#EAD3CC",
+      "text": "#1E0B0C",
+      "textSecondary": "#7A5E5A",
+      "squares": ["#F1E2DD","#F7C6BF","#F08A80","#E1141A","#9A0B10"],
+      "squareEmpty": "#F5EAE6"
+    }
+  }
+}
