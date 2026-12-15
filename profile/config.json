@@ -36,32 +36,32 @@
   },
   "colors": {
     "dark": {
-      "card": "#101f18",
-      "border": "#345846",
-      "text": "#effaf2",
-      "sub": "#aec8b8",
-      "accent": "#82dda2",
+      "card": "#0d1117",
+      "border": "#1f6feb",
+      "text": "#e6edf3",
+      "sub": "#9da7b3",
+      "accent": "#58a6ff",
       "sq": [
-        "#246044",
-        "#37865a",
-        "#4fb576",
-        "#82dda2"
+        "#163454",
+        "#1f5797",
+        "#388bfd",
+        "#79c0ff"
       ],
-      "empty": "#20392b"
+      "empty": "#161f2d"
     },
     "light": {
-      "card": "#f0f8f2",
-      "border": "#bdd8c5",
-      "text": "#132f20",
-      "sub": "#3b5d48",
-      "accent": "#176341",
+      "card": "#f6f8fa",
+      "border": "#0969da",
+      "text": "#1f2328",
+      "sub": "#57606a",
+      "accent": "#0969da",
       "sq": [
-        "#aad8b7",
-        "#70b98a",
-        "#3a9461",
-        "#176341"
+        "#b6e3ff",
+        "#80ccff",
+        "#218bff",
+        "#0550ae"
       ],
-      "empty": "#e0ede3"
+      "empty": "#e6edf5"
     }
   },
   "bio": "Comecei no suporte técnico e migrei para o desenvolvimento em 2024. Hoje trabalho com automação fiscal e estudo arquitetura de APIs e filas em .NET."

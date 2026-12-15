@@ -7,12 +7,32 @@
 
 Comecei no suporte técnico e migrei para o desenvolvimento em 2024. Hoje trabalho com automação fiscal e estudo arquitetura de APIs e filas em .NET.
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/commits-dark.svg">
+  <img src="profile/cards/commits-light.svg" alt="Animação de contribuições formando Gusta-collab" width="800">
+</picture>
+
 ## Projetos
 
-- [**SPEDautomacao**](https://github.com/Gusta-collab/SPEDautomacao) — Automação de documentos fiscais no e-CAC via Selenium (Python).
-- [**calculadora-fiscal**](https://github.com/Gusta-collab/calculadora_fiscal) — Calcula regime tributário e gera DANFSe automaticamente (Java).
-- [**conversor-app**](https://github.com/Gusta-collab/conversor-app) — Conversor de arquivos com interface gráfica (Python).
-- [**portifolio-dev**](https://github.com/Gusta-collab/portifolio-dev) — Site com meus projetos de desenvolvimento (JavaScript).
+<a href="https://github.com/Gusta-collab/SPEDautomacao"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-SPEDautomacao-dark.svg">
+  <img src="profile/cards/project-SPEDautomacao-light.svg" alt="SPEDautomacao · Automação de documentos fiscais no e-CAC via Selenium · Python" width="800">
+</picture></a>
+
+<a href="https://github.com/Gusta-collab/calculadora_fiscal"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-calculadora-fiscal-dark.svg">
+  <img src="profile/cards/project-calculadora-fiscal-light.svg" alt="calculadora-fiscal · Calcula regime tributário e gera DANFSe automaticamente · Java" width="800">
+</picture></a>
+
+<a href="https://github.com/Gusta-collab/conversor-app"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-conversor-app-dark.svg">
+  <img src="profile/cards/project-conversor-app-light.svg" alt="conversor-app · Conversor de arquivos com interface gráfica · Python" width="800">
+</picture></a>
+
+<a href="https://github.com/Gusta-collab/portifolio-dev"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-portifolio-dev-dark.svg">
+  <img src="profile/cards/project-portifolio-dev-light.svg" alt="portifolio-dev · Site com meus projetos de desenvolvimento · JavaScript" width="800">
+</picture></a>
 
 ## Contato
 
