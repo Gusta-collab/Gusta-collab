@@ -3,6 +3,7 @@
   "fullName": "Gustavo Alexandre",
   "role": "Desenvolvedor .NET & Automação",
   "roleShort": "Analista de TI / Dev. Desktop",
+  "email": "gferreira.tech@gmail.com",
   "technologies": "C#/.NET · Python · Automação",
   "location": "Brasil",
   "projects": [
@@ -33,13 +34,13 @@
   ],
   "links": {
     "site": "https://eu.gustavu.com",
-    "email": "mailto:contato@gustavu.com",
+    "email": "mailto:gferreira.tech@gmail.com",
     "linkedin": "https://linkedin.com/in/gustavoferreirati"
   },
   "colors": {
     "dark": {
-      "card": "#0d1117",
-      "border": "#1f6feb",
+      "card": "#10182a",
+      "border": "#263a62",
       "text": "#e6edf3",
       "sub": "#9da7b3",
       "accent": "#58a6ff",

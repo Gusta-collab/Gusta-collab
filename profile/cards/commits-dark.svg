@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="800" height="160" viewBox="0 0 800 160" font-family="'Cascadia Code', Consolas, monospace">
 
-<rect x="1" y="1" width="798" height="158" rx="18" fill="#0d1117" stroke="#1f6feb" stroke-width="2"/>
+<rect x="1" y="1" width="798" height="158" rx="18" fill="#10182a" stroke="#263a62" stroke-width="2"/>
 <rect x="32" y="34" width="8" height="8" rx="2" fill="#163454" opacity="0">
 <animate attributeName="opacity" values="0;0;1;1;0;0;0" keyTimes="0;0.001;0.22;0.42;0.56;0.88;1" dur="9s" repeatCount="indefinite"/>
 </rect>

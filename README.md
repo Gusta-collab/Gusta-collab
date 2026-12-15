@@ -35,14 +35,9 @@
 </tr>
 </table>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/commits-dark.svg">
-  <img src="profile/cards/commits-light.svg" alt="Animação de contribuições formando Gusta-collab" width="800">
-</picture>
-
-<a href="mailto:contato@gustavu.com"><picture>
+<a href="mailto:gferreira.tech@gmail.com"><picture>
   <source media="(prefers-color-scheme: dark)" srcset="profile/cards/contact-dark.svg">
   <img src="profile/cards/contact-light.svg" alt="Fale comigo" width="800">
 </picture></a>
 
-**Contato** · [Portfólio](https://eu.gustavu.com) · [LinkedIn](https://linkedin.com/in/gustavoferreirati) · [E-mail](mailto:contato@gustavu.com)
+**Contato** · [Portfólio](https://eu.gustavu.com) · [LinkedIn](https://linkedin.com/in/gustavoferreirati) · [E-mail](mailto:gferreira.tech@gmail.com)

@@ -49,25 +49,42 @@ ${body}
 `;
 }
 
-function header(theme) {
-  return card(1000, 260, theme, `
-${label(760, 38, 14, theme.sub, 'C#  /  .NET    PYTHON    AUTOMAÇÃO', 700)}
-<circle cx="86" cy="105" r="43" fill="#151c2b" stroke="${theme.border}" stroke-width="2"/>
-<circle cx="86" cy="105" r="35" fill="${theme.accent}" opacity=".12"/>
-${label(86, 119, 38, theme.text, 'GA', 700)}
-<text x="86" y="105" text-anchor="middle"/>
-${label(158, 88, 15, theme.accent, 'DESENVOLVIMENTO  &  AUTOMAÇÃO', 700)}
-${label(158, 135, 48, theme.text, cfg.fullName + '.', 700)}
-${label(158, 174, 22, theme.accent, cfg.role, 700)}
-<rect x="958" y="120" width="28" height="28" rx="6" fill="#111827" stroke="${theme.border}" stroke-width="1"/>
-<path d="M966 140l12-12m-8 0h8v8" fill="none" stroke="${theme.sub}" stroke-width="2"/>
-<line x1="28" y1="210" x2="972" y2="210" stroke="${theme.border}" stroke-width="1" opacity=".7"/>
-<circle cx="48" cy="239" r="9" fill="none" stroke="${theme.sub}" stroke-width="1.5"/>
-<rect x="44" y="236" width="8" height="7" rx="1" fill="none" stroke="${theme.sub}" stroke-width="1.5"/>
-${label(74, 245, 18, theme.text, cfg.roleShort, 700)}
-<circle cx="328" cy="239" r="10" fill="none" stroke="${theme.sub}" stroke-width="1.5"/>
-${label(348, 245, 18, theme.text, cfg.location, 700)}
-${label(728, 245, 18, theme.text, 'Windows · RPA · IA', 700)}
+function header(theme, github) {
+  return card(800, 560, theme, `
+${label(570, 34, 12, theme.sub, 'C#  /  .NET    PYTHON    AUTOMAÇÃO', 700)}
+<circle cx="78" cy="118" r="42" fill="#d6b59b" opacity=".18"/>
+<circle cx="78" cy="118" r="35" fill="#b99b83"/>
+${label(78, 128, 31, '#10182a', 'GA', 700)}
+${label(145, 89, 12, '#d8ad72', 'DESENVOLVIMENTO  &  AUTOMAÇÃO', 700)}
+${label(145, 137, 34, theme.text, cfg.fullName + '.', 700)}
+${label(145, 168, 16, '#d9e6ff', cfg.role, 700)}
+<rect x="760" y="125" width="24" height="24" rx="5" fill="#141e31" stroke="${theme.border}" stroke-width="1"/>
+<path d="M767 142l10-10m-6 0h6v6" fill="none" stroke="#aeb7c6" stroke-width="1.5"/>
+<line x1="30" y1="210" x2="770" y2="210" stroke="${theme.border}" stroke-width="1"/>
+<circle cx="45" cy="242" r="8" fill="none" stroke="#7f8ba1" stroke-width="1.5"/>
+<rect x="41" y="239" width="8" height="6" rx="1" fill="none" stroke="#7f8ba1" stroke-width="1.5"/>
+${label(68, 248, 15, theme.text, cfg.roleShort, 700)}
+<circle cx="45" cy="286" r="8" fill="none" stroke="#7f8ba1" stroke-width="1.5"/>
+<circle cx="45" cy="284" r="2" fill="#7f8ba1"/>
+${label(68, 292, 15, theme.text, cfg.location, 700)}
+${label(540, 292, 15, theme.text, 'Windows · RPA · IA', 700)}
+<circle cx="45" cy="330" r="8" fill="none" stroke="#7f8ba1" stroke-width="1.5"/>
+<rect x="41" y="327" width="8" height="6" rx="1" fill="none" stroke="#7f8ba1" stroke-width="1.5"/>
+${label(68, 336, 15, theme.text, cfg.email, 700)}
+<path d="M756 333l10-10m-6 0h6v6" fill="none" stroke="#7f8ba1" stroke-width="1.5"/>
+<rect x="30" y="360" width="360" height="38" rx="7" fill="#141e31" stroke="${theme.border}" stroke-width="1"/>
+<circle cx="50" cy="379" r="8" fill="none" stroke="#d8e0ef" stroke-width="1.5"/>
+${label(68, 385, 15, theme.text, 'GitHub', 700)}
+${label(68, 399, 12, '#7f8ba1', '@Gusta-collab')}
+<path d="M374 374l10-10m-6 0h6v6" fill="none" stroke="#7f8ba1" stroke-width="1.5"/>
+<rect x="410" y="360" width="360" height="38" rx="7" fill="#141e31" stroke="${theme.border}" stroke-width="1"/>
+<rect x="430" y="370" width="12" height="12" rx="2" fill="#7f8ba1"/>
+${label(448, 385, 15, theme.text, 'LinkedIn', 700)}
+${label(448, 399, 12, '#7f8ba1', '/in/gustavoferreirati')}
+<path d="M754 374l10-10m-6 0h6v6" fill="none" stroke="#7f8ba1" stroke-width="1.5"/>
+<g transform="translate(0,390)">
+${contributionAnimation(cfg.username, theme, github?.calendar)}
+</g>
 `);
 }
 
@@ -148,7 +165,7 @@ function picture(id, alt) {
 mkdirSync(cardsDir, { recursive: true });
 for (const mode of ['light', 'dark']) {
   const theme = cfg.colors[mode];
-  writeFileSync(join(cardsDir, `header-${mode}.svg`), header(theme));
+  writeFileSync(join(cardsDir, `header-${mode}.svg`), header(theme, data));
   writeFileSync(join(cardsDir, `about-${mode}.svg`), aboutCard(theme));
   writeFileSync(join(cardsDir, `contact-${mode}.svg`), contactCard(theme));
   writeFileSync(join(cardsDir, `commits-${mode}.svg`), card(800, 160, theme,
@@ -184,7 +201,6 @@ const sections = [
   picture('header', `${cfg.fullName} · ${cfg.role} · ${cfg.location}`),
   picture('about', 'Sobre Gustavo Alexandre'),
   `## Projetos\n\n${projects}`,
-  picture('commits', 'Animação de contribuições formando ' + cfg.username),
 ];
 if (data) {
   const { stats, streak, languages } = data;
