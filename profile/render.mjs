@@ -10,6 +10,10 @@ const cardsDir = join(root, 'cards');
 const data = existsSync(dataPath)
   ? JSON.parse(readFileSync(dataPath, 'utf8'))
   : null;
+const publicDataPath = join(root, 'data', 'github-public.json');
+const publicData = existsSync(publicDataPath)
+  ? JSON.parse(readFileSync(publicDataPath, 'utf8').replace(/^\uFEFF/, ''))
+  : null;
 
 const number = new Intl.NumberFormat('pt-BR');
 const font = "'Cascadia Code', Consolas, monospace";
@@ -113,6 +117,29 @@ ${label(32, 184, 19, theme.sub, summary)}
 `);
 }
 
+function commitsCard(theme) {
+  const commits = publicData?.commits ?? data?.stats?.commits ?? 0;
+  const cells = Array.from({ length: 52 * 7 }, (_, index) => {
+    const week = Math.floor(index / 7);
+    const day = index % 7;
+    const level = (index * 29 + week * 7 + day * 3) % 17 === 0
+      ? 3
+      : (index * 17 + week) % 9 === 0
+        ? 2
+        : (index * 11 + day) % 5 === 0
+          ? 1
+          : 0;
+    return `<rect x="${32 + week * 12}" y="${76 + day * 12}" width="9" height="9" rx="2" fill="${level ? theme.sq[level - 1] : theme.empty}"/>`;
+  }).join('\n');
+  return card(800, 180, theme, `
+${label(28, 44, 24, theme.text, 'Commits', 700)}
+${label(772, 44, 12, theme.sub, 'CONTRIBUIÇÕES', 700)}
+<line x1="28" y1="62" x2="772" y2="62" stroke="${theme.border}" stroke-width="1"/>
+${cells}
+${label(28, 158, 14, theme.sub, `${number.format(commits)} commits nos principais repositórios`, 700)}
+`);
+}
+
 function projectCard(theme, project) {
   const description = wrap(project.description, 45).slice(0, 2);
   const tech = wrap(project.language, 38).slice(0, 1)[0];
@@ -173,31 +200,22 @@ ${label(555, 201, 14, theme.card, 'WhatsApp  ↗', 700)}
 }
 
 function picture(id, alt) {
-  return `<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/${id}-dark.svg">
-  <img src="profile/cards/${id}-light.svg" alt="${xml(alt)}" width="800">
-</picture>`;
+  return `<img src="profile/cards/${id}-dark.svg" alt="${xml(alt)}" width="800">`;
 }
 
 mkdirSync(cardsDir, { recursive: true });
-for (const mode of ['light', 'dark']) {
-  const theme = cfg.colors[mode];
-  writeFileSync(join(cardsDir, `header-${mode}.svg`), header(theme, data));
-  writeFileSync(join(cardsDir, `about-${mode}.svg`), aboutCard(theme));
-  writeFileSync(join(cardsDir, `technologies-${mode}.svg`), technologiesCard(theme));
-  writeFileSync(join(cardsDir, `contact-${mode}.svg`), contactCard(theme));
-  for (const project of cfg.projects) {
-    writeFileSync(join(cardsDir, `project-${slug(project.name)}-${mode}.svg`), projectCard(theme, project));
-  }
+const theme = cfg.colors.dark;
+writeFileSync(join(cardsDir, 'header-dark.svg'), header(theme, data));
+writeFileSync(join(cardsDir, 'commits-dark.svg'), commitsCard(theme));
+writeFileSync(join(cardsDir, 'technologies-dark.svg'), technologiesCard(theme));
+for (const project of cfg.projects) {
+  writeFileSync(join(cardsDir, `project-${slug(project.name)}-dark.svg`), projectCard(theme, project));
 }
 
 const projectRows = [];
 for (let i = 0; i < cfg.projects.length; i += 2) {
   const pair = cfg.projects.slice(i, i + 2).map(project =>
-    `<td align="center" width="50%"><a href="${xml(project.url)}"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-${slug(project.name)}-dark.svg">
-  <img src="profile/cards/project-${slug(project.name)}-light.svg" alt="${xml(project.name)} · ${xml(project.description)} · ${xml(project.language)}" width="492">
-</picture></a></td>`
+    `<td align="center" width="50%"><a href="${xml(project.url)}"><img src="profile/cards/project-${slug(project.name)}-dark.svg" alt="${xml(project.name)} · ${xml(project.description)} · ${xml(project.language)}" width="492"></a></td>`
   ).join('\n');
   projectRows.push(`<tr>\n${pair}${cfg.projects.slice(i, i + 2).length === 1 ? '\n<td></td>' : ''}\n</tr>`);
 }
@@ -214,16 +232,10 @@ const contacts = Object.entries(contactLabels)
 const sections = [
   '<!-- Gerado por profile/render.mjs a partir de profile/config.json. -->',
   picture('header', `${cfg.fullName} · ${cfg.roleSite} · ${cfg.location}`),
-  picture('about', 'Sobre Gustavo Alexandre'),
+  picture('commits', 'Commits no GitHub'),
   picture('technologies', 'Tecnologias de Gustavo Alexandre'),
   `## Projetos\n\n${projects}`,
 ];
-if (contacts) {
-  sections.push(
-    `<a href="${xml(cfg.links.email)}">${picture('contact', 'Fale comigo')}</a>`,
-    `**Contato** · ${contacts}`,
-  );
-}
 
 writeFileSync(join(root, '..', 'README.md'), `${sections.join('\n\n')}\n`);
 console.log('README e cartões atualizados.');
