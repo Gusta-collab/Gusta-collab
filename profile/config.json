@@ -2,6 +2,8 @@
   "username": "Gusta-collab",
   "fullName": "Gustavo Alexandre",
   "role": "Desenvolvedor .NET & Automação",
+  "roleShort": "Analista de TI / Dev. Desktop",
+  "technologies": "C#/.NET · Python · Automação",
   "location": "Brasil",
   "projects": [
     {
@@ -64,5 +66,10 @@
       "empty": "#e6edf5"
     }
   },
-  "bio": "Comecei no suporte técnico e migrei para o desenvolvimento em 2024. Hoje trabalho com automação fiscal e estudo arquitetura de APIs e filas em .NET."
+  "bio": "Desenvolvo aplicações Windows com C#/.NET e automações em Python. Meu trabalho está ligado a rotinas fiscais, documentos e processos internos.",
+  "bioPoints": [
+    "Automação de consultas, coleta de arquivos e organização de documentos do e-CAC e SPED.",
+    "Integração com planilhas, geração de PDFs e armazenamento no Google Drive.",
+    "RPA, uso de IA e suporte a equipes em processos internos."
+  ]
 }
