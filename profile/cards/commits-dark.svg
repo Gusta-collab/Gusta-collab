@@ -4,7 +4,7 @@
 
 <text x="32" y="41" font-size="12" fill="#9c9c9c" font-weight="700" >02 / ATIVIDADE</text>
 <text x="32" y="76" font-size="25" fill="#f4f4f4" font-weight="700" >Commits no GitHub</text>
-<text x="768" y="77" font-size="31" fill="#e6e6e6" font-weight="700" text-anchor="end">99</text>
+<text x="768" y="77" font-size="31" fill="#e6e6e6" font-weight="700" text-anchor="end">103</text>
 <line x1="32" y1="94" x2="768" y2="94" stroke="#282828"/>
 
 <rect class="grid-cell" x="32" y="108" width="10" height="10" rx="2" fill="#111111" opacity="1">
@@ -13,7 +13,7 @@
 <rect class="grid-cell" x="32" y="121" width="10" height="10" rx="2" fill="#111111" opacity="1">
   <animate attributeName="opacity" values="1;1;0.12;0.12;1;1" keyTimes="0;0.18;0.24;0.58;0.64;1" dur="12s" repeatCount="indefinite"/>
 </rect>
-<rect class="grid-cell" x="32" y="134" width="10" height="10" rx="2" fill="#555555" opacity="1">
+<rect class="grid-cell" x="32" y="134" width="10" height="10" rx="2" fill="#111111" opacity="1">
   <animate attributeName="opacity" values="1;1;0.12;0.12;1;1" keyTimes="0;0.18;0.24;0.58;0.64;1" dur="12s" repeatCount="indefinite"/>
 </rect>
 <rect class="grid-cell" x="32" y="147" width="10" height="10" rx="2" fill="#111111" opacity="1">
@@ -28,7 +28,7 @@
 <rect class="grid-cell" x="32" y="186" width="10" height="10" rx="2" fill="#111111" opacity="1">
   <animate attributeName="opacity" values="1;1;0.12;0.12;1;1" keyTimes="0;0.18;0.24;0.58;0.64;1" dur="12s" repeatCount="indefinite"/>
 </rect>
-<rect class="grid-cell" x="45.5" y="108" width="10" height="10" rx="2" fill="#252525" opacity="1">
+<rect class="grid-cell" x="45.5" y="108" width="10" height="10" rx="2" fill="#111111" opacity="1">
   <animate attributeName="opacity" values="1;1;0.12;0.12;1;1" keyTimes="0;0.18;0.24;0.58;0.64;1" dur="12s" repeatCount="indefinite"/>
 </rect>
 <rect class="grid-cell" x="45.5" y="121" width="10" height="10" rx="2" fill="#111111" opacity="1">
@@ -43,7 +43,7 @@
 <rect class="grid-cell" x="45.5" y="160" width="10" height="10" rx="2" fill="#111111" opacity="1">
   <animate attributeName="opacity" values="1;1;0.12;0.12;1;1" keyTimes="0;0.18;0.24;0.58;0.64;1" dur="12s" repeatCount="indefinite"/>
 </rect>
-<rect class="grid-cell" x="45.5" y="173" width="10" height="10" rx="2" fill="#555555" opacity="1">
+<rect class="grid-cell" x="45.5" y="173" width="10" height="10" rx="2" fill="#111111" opacity="1">
   <animate attributeName="opacity" values="1;1;0.12;0.12;1;1" keyTimes="0;0.18;0.24;0.58;0.64;1" dur="12s" repeatCount="indefinite"/>
 </rect>
 <rect class="grid-cell" x="45.5" y="186" width="10" height="10" rx="2" fill="#111111" opacity="1">
@@ -52,19 +52,19 @@
 <rect class="grid-cell" x="59" y="108" width="10" height="10" rx="2" fill="#111111" opacity="1">
   <animate attributeName="opacity" values="1;1;0.12;0.12;1;1" keyTimes="0;0.18;0.24;0.58;0.64;1" dur="12s" repeatCount="indefinite"/>
 </rect>
-<rect class="grid-cell" x="59" y="121" width="10" height="10" rx="2" fill="#888888" opacity="1">
+<rect class="grid-cell" x="59" y="121" width="10" height="10" rx="2" fill="#111111" opacity="1">
   <animate attributeName="opacity" values="1;1;0.12;0.12;1;1" keyTimes="0;0.18;0.24;0.58;0.64;1" dur="12s" repeatCount="indefinite"/>
 </rect>
 <rect class="grid-cell" x="59" y="134" width="10" height="10" rx="2" fill="#111111" opacity="1">
   <animate attributeName="opacity" values="1;1;0.12;0.12;1;1" keyTimes="0;0.18;0.24;0.58;0.64;1" dur="12s" repeatCount="indefinite"/>
 </rect>
-<rect class="grid-cell" x="59" y="147" width="10" height="10" rx="2" fill="#252525" opacity="1">
+<rect class="grid-cell" x="59" y="147" width="10" height="10" rx="2" fill="#111111" opacity="1">
   <animate attributeName="opacity" values="1;1;0.12;0.12;1;1" keyTimes="0;0.18;0.24;0.58;0.64;1" dur="12s" repeatCount="indefinite"/>
 </rect>
-<rect class="grid-cell" x="59" y="160" width="10" height="10" rx="2" fill="#111111" opacity="1">
+<rect class="grid-cell" x="59" y="160" width="10" height="10" rx="2" fill="#555555" opacity="1">
   <animate attributeName="opacity" values="1;1;0.12;0.12;1;1" keyTimes="0;0.18;0.24;0.58;0.64;1" dur="12s" repeatCount="indefinite"/>
 </rect>
-<rect class="grid-cell" x="59" y="173" width="10" height="10" rx="2" fill="#111111" opacity="1">
+<rect class="grid-cell" x="59" y="173" width="10" height="10" rx="2" fill="#252525" opacity="1">
   <animate attributeName="opacity" values="1;1;0.12;0.12;1;1" keyTimes="0;0.18;0.24;0.58;0.64;1" dur="12s" repeatCount="indefinite"/>
 </rect>
 <rect class="grid-cell" x="59" y="186" width="10" height="10" rx="2" fill="#111111" opacity="1">
@@ -82,28 +82,28 @@
 <rect class="grid-cell" x="72.5" y="147" width="10" height="10" rx="2" fill="#111111" opacity="1">
   <animate attributeName="opacity" values="1;1;0.12;0.12;1;1" keyTimes="0;0.18;0.24;0.58;0.64;1" dur="12s" repeatCount="indefinite"/>
 </rect>
-<rect class="grid-cell" x="72.5" y="160" width="10" height="10" rx="2" fill="#888888" opacity="1">
+<rect class="grid-cell" x="72.5" y="160" width="10" height="10" rx="2" fill="#111111" opacity="1">
   <animate attributeName="opacity" values="1;1;0.12;0.12;1;1" keyTimes="0;0.18;0.24;0.58;0.64;1" dur="12s" repeatCount="indefinite"/>
 </rect>
-<rect class="grid-cell" x="72.5" y="173" width="10" height="10" rx="2" fill="#111111" opacity="1">
+<rect class="grid-cell" x="72.5" y="173" width="10" height="10" rx="2" fill="#cfcfcf" opacity="1">
   <animate attributeName="opacity" values="1;1;0.12;0.12;1;1" keyTimes="0;0.18;0.24;0.58;0.64;1" dur="12s" repeatCount="indefinite"/>
 </rect>
-<rect class="grid-cell" x="72.5" y="186" width="10" height="10" rx="2" fill="#252525" opacity="1">
+<rect class="grid-cell" x="72.5" y="186" width="10" height="10" rx="2" fill="#111111" opacity="1">
   <animate attributeName="opacity" values="1;1;0.12;0.12;1;1" keyTimes="0;0.18;0.24;0.58;0.64;1" dur="12s" repeatCount="indefinite"/>
 </rect>
 <rect class="grid-cell" x="86" y="108" width="10" height="10" rx="2" fill="#111111" opacity="1">
   <animate attributeName="opacity" values="1;1;0.12;0.12;1;1" keyTimes="0;0.18;0.24;0.58;0.64;1" dur="12s" repeatCount="indefinite"/>
 </rect>
-<rect class="grid-cell" x="86" y="121" width="10" height="10" rx="2" fill="#111111" opacity="1">
+<rect class="grid-cell" x="86" y="121" width="10" height="10" rx="2" fill="#555555" opacity="1">
   <animate attributeName="opacity" values="1;1;0.12;0.12;1;1" keyTimes="0;0.18;0.24;0.58;0.64;1" dur="12s" repeatCount="indefinite"/>
 </rect>
-<rect class="grid-cell" x="86" y="134" width="10" height="10" rx="2" fill="#555555" opacity="1">
+<rect class="grid-cell" x="86" y="134" width="10" height="10" rx="2" fill="#111111" opacity="1">
   <animate attributeName="opacity" values="1;1;0.12;0.12;1;1" keyTimes="0;0.18;0.24;0.58;0.64;1" dur="12s" repeatCount="indefinite"/>
 </rect>
 <rect class="grid-cell" x="86" y="147" width="10" height="10" rx="2" fill="#111111" opacity="1">
   <animate attributeName="opacity" values="1;1;0.12;0.12;1;1" keyTimes="0;0.18;0.24;0.58;0.64;1" dur="12s" repeatCount="indefinite"/>
 </rect>
-<rect class="grid-cell" x="86" y="160" width="10" height="10" rx="2" fill="#111111" opacity="1">
+<rect class="grid-cell" x="86" y="160" width="10" height="10" rx="2" fill="#888888" opacity="1">
   <animate attributeName="opacity" values="1;1;0.12;0.12;1;1" keyTimes="0;0.18;0.24;0.58;0.64;1" dur="12s" repeatCount="indefinite"/>
 </rect>
 <rect class="grid-cell" x="86" y="173" width="10" height="10" rx="2" fill="#111111" opacity="1">
@@ -112,7 +112,7 @@
 <rect class="grid-cell" x="86" y="186" width="10" height="10" rx="2" fill="#111111" opacity="1">
   <animate attributeName="opacity" values="1;1;0.12;0.12;1;1" keyTimes="0;0.18;0.24;0.58;0.64;1" dur="12s" repeatCount="indefinite"/>
 </rect>
-<rect class="grid-cell" x="99.5" y="108" width="10" height="10" rx="2" fill="#252525" opacity="1">
+<rect class="grid-cell" x="99.5" y="108" width="10" height="10" rx="2" fill="#111111" opacity="1">
   <animate attributeName="opacity" values="1;1;0.12;0.12;1;1" keyTimes="0;0.18;0.24;0.58;0.64;1" dur="12s" repeatCount="indefinite"/>
 </rect>
 <rect class="grid-cell" x="99.5" y="121" width="10" height="10" rx="2" fill="#111111" opacity="1">
@@ -127,7 +127,7 @@
 <rect class="grid-cell" x="99.5" y="160" width="10" height="10" rx="2" fill="#111111" opacity="1">
   <animate attributeName="opacity" values="1;1;0.12;0.12;1;1" keyTimes="0;0.18;0.24;0.58;0.64;1" dur="12s" repeatCount="indefinite"/>
 </rect>
-<rect class="grid-cell" x="99.5" y="173" width="10" height="10" rx="2" fill="#555555" opacity="1">
+<rect class="grid-cell" x="99.5" y="173" width="10" height="10" rx="2" fill="#111111" opacity="1">
   <animate attributeName="opacity" values="1;1;0.12;0.12;1;1" keyTimes="0;0.18;0.24;0.58;0.64;1" dur="12s" repeatCount="indefinite"/>
 </rect>
 <rect class="grid-cell" x="99.5" y="186" width="10" height="10" rx="2" fill="#111111" opacity="1">
@@ -136,13 +136,13 @@
 <rect class="grid-cell" x="113" y="108" width="10" height="10" rx="2" fill="#111111" opacity="1">
   <animate attributeName="opacity" values="1;1;0.12;0.12;1;1" keyTimes="0;0.18;0.24;0.58;0.64;1" dur="12s" repeatCount="indefinite"/>
 </rect>
-<rect class="grid-cell" x="113" y="121" width="10" height="10" rx="2" fill="#888888" opacity="1">
+<rect class="grid-cell" x="113" y="121" width="10" height="10" rx="2" fill="#111111" opacity="1">
   <animate attributeName="opacity" values="1;1;0.12;0.12;1;1" keyTimes="0;0.18;0.24;0.58;0.64;1" dur="12s" repeatCount="indefinite"/>
 </rect>
 <rect class="grid-cell" x="113" y="134" width="10" height="10" rx="2" fill="#111111" opacity="1">
   <animate attributeName="opacity" values="1;1;0.12;0.12;1;1" keyTimes="0;0.18;0.24;0.58;0.64;1" dur="12s" repeatCount="indefinite"/>
 </rect>
-<rect class="grid-cell" x="113" y="147" width="10" height="10" rx="2" fill="#252525" opacity="1">
+<rect class="grid-cell" x="113" y="147" width="10" height="10" rx="2" fill="#111111" opacity="1">
   <animate attributeName="opacity" values="1;1;0.12;0.12;1;1" keyTimes="0;0.18;0.24;0.58;0.64;1" dur="12s" repeatCount="indefinite"/>
 </rect>
 <rect class="grid-cell" x="113" y="160" width="10" height="10" rx="2" fill="#111111" opacity="1">
@@ -160,19 +160,19 @@
 <rect class="grid-cell" x="126.5" y="121" width="10" height="10" rx="2" fill="#111111" opacity="1">
   <animate attributeName="opacity" values="1;1;0.12;0.12;1;1" keyTimes="0;0.18;0.24;0.58;0.64;1" dur="12s" repeatCount="indefinite"/>
 </rect>
-<rect class="grid-cell" x="126.5" y="134" width="10" height="10" rx="2" fill="#252525" opacity="1">
+<rect class="grid-cell" x="126.5" y="134" width="10" height="10" rx="2" fill="#111111" opacity="1">
   <animate attributeName="opacity" values="1;1;0.12;0.12;1;1" keyTimes="0;0.18;0.24;0.58;0.64;1" dur="12s" repeatCount="indefinite"/>
 </rect>
 <rect class="grid-cell" x="126.5" y="147" width="10" height="10" rx="2" fill="#111111" opacity="1">
   <animate attributeName="opacity" values="1;1;0.12;0.12;1;1" keyTimes="0;0.18;0.24;0.58;0.64;1" dur="12s" repeatCount="indefinite"/>
 </rect>
-<rect class="grid-cell" x="126.5" y="160" width="10" height="10" rx="2" fill="#888888" opacity="1">
+<rect class="grid-cell" x="126.5" y="160" width="10" height="10" rx="2" fill="#111111" opacity="1">
   <animate attributeName="opacity" values="1;1;0.12;0.12;1;1" keyTimes="0;0.18;0.24;0.58;0.64;1" dur="12s" repeatCount="indefinite"/>
 </rect>
 <rect class="grid-cell" x="126.5" y="173" width="10" height="10" rx="2" fill="#111111" opacity="1">
   <animate attributeName="opacity" values="1;1;0.12;0.12;1;1" keyTimes="0;0.18;0.24;0.58;0.64;1" dur="12s" repeatCount="indefinite"/>
 </rect>
-<rect class="grid-cell" x="126.5" y="186" width="10" height="10" rx="2" fill="#252525" opacity="1">
+<rect class="grid-cell" x="126.5" y="186" width="10" height="10" rx="2" fill="#111111" opacity="1">
   <animate attributeName="opacity" values="1;1;0.12;0.12;1;1" keyTimes="0;0.18;0.24;0.58;0.64;1" dur="12s" repeatCount="indefinite"/>
 </rect>
 <rect class="grid-cell" x="140" y="108" width="10" height="10" rx="2" fill="#111111" opacity="1">
@@ -181,7 +181,7 @@
 <rect class="grid-cell" x="140" y="121" width="10" height="10" rx="2" fill="#111111" opacity="1">
   <animate attributeName="opacity" values="1;1;0.12;0.12;1;1" keyTimes="0;0.18;0.24;0.58;0.64;1" dur="12s" repeatCount="indefinite"/>
 </rect>
-<rect class="grid-cell" x="140" y="134" width="10" height="10" rx="2" fill="#555555" opacity="1">
+<rect class="grid-cell" x="140" y="134" width="10" height="10" rx="2" fill="#111111" opacity="1">
   <animate attributeName="opacity" values="1;1;0.12;0.12;1;1" keyTimes="0;0.18;0.24;0.58;0.64;1" dur="12s" repeatCount="indefinite"/>
 </rect>
 <rect class="grid-cell" x="140" y="147" width="10" height="10" rx="2" fill="#111111" opacity="1">
@@ -190,13 +190,13 @@
 <rect class="grid-cell" x="140" y="160" width="10" height="10" rx="2" fill="#111111" opacity="1">
   <animate attributeName="opacity" values="1;1;0.12;0.12;1;1" keyTimes="0;0.18;0.24;0.58;0.64;1" dur="12s" repeatCount="indefinite"/>
 </rect>
-<rect class="grid-cell" x="140" y="173" width="10" height="10" rx="2" fill="#252525" opacity="1">
+<rect class="grid-cell" x="140" y="173" width="10" height="10" rx="2" fill="#111111" opacity="1">
   <animate attributeName="opacity" values="1;1;0.12;0.12;1;1" keyTimes="0;0.18;0.24;0.58;0.64;1" dur="12s" repeatCount="indefinite"/>
 </rect>
 <rect class="grid-cell" x="140" y="186" width="10" height="10" rx="2" fill="#111111" opacity="1">
   <animate attributeName="opacity" values="1;1;0.12;0.12;1;1" keyTimes="0;0.18;0.24;0.58;0.64;1" dur="12s" repeatCount="indefinite"/>
 </rect>
-<rect class="grid-cell" x="153.5" y="108" width="10" height="10" rx="2" fill="#252525" opacity="1">
+<rect class="grid-cell" x="153.5" y="108" width="10" height="10" rx="2" fill="#111111" opacity="1">
   <animate attributeName="opacity" values="1;1;0.12;0.12;1;1" keyTimes="0;0.18;0.24;0.58;0.64;1" dur="12s" repeatCount="indefinite"/>
 </rect>
 <rect class="grid-cell" x="153.5" y="121" width="10" height="10" rx="2" fill="#111111" opacity="1">
@@ -211,7 +211,7 @@
 <rect class="grid-cell" x="153.5" y="160" width="10" height="10" rx="2" fill="#111111" opacity="1">
   <animate attributeName="opacity" values="1;1;0.12;0.12;1;1" keyTimes="0;0.18;0.24;0.58;0.64;1" dur="12s" repeatCount="indefinite"/>
 </rect>
-<rect class="grid-cell" x="153.5" y="173" width="10" height="10" rx="2" fill="#555555" opacity="1">
+<rect class="grid-cell" x="153.5" y="173" width="10" height="10" rx="2" fill="#111111" opacity="1">
   <animate attributeName="opacity" values="1;1;0.12;0.12;1;1" keyTimes="0;0.18;0.24;0.58;0.64;1" dur="12s" repeatCount="indefinite"/>
 </rect>
 <rect class="grid-cell" x="153.5" y="186" width="10" height="10" rx="2" fill="#111111" opacity="1">
@@ -220,16 +220,16 @@
 <rect class="grid-cell" x="167" y="108" width="10" height="10" rx="2" fill="#111111" opacity="1">
   <animate attributeName="opacity" values="1;1;0.12;0.12;1;1" keyTimes="0;0.18;0.24;0.58;0.64;1" dur="12s" repeatCount="indefinite"/>
 </rect>
-<rect class="grid-cell" x="167" y="121" width="10" height="10" rx="2" fill="#888888" opacity="1">
+<rect class="grid-cell" x="167" y="121" width="10" height="10" rx="2" fill="#111111" opacity="1">
   <animate attributeName="opacity" values="1;1;0.12;0.12;1;1" keyTimes="0;0.18;0.24;0.58;0.64;1" dur="12s" repeatCount="indefinite"/>
 </rect>
 <rect class="grid-cell" x="167" y="134" width="10" height="10" rx="2" fill="#111111" opacity="1">
   <animate attributeName="opacity" values="1;1;0.12;0.12;1;1" keyTimes="0;0.18;0.24;0.58;0.64;1" dur="12s" repeatCount="indefinite"/>
 </rect>
-<rect class="grid-cell" x="167" y="147" width="10" height="10" rx="2" fill="#252525" opacity="1">
+<rect class="grid-cell" x="167" y="147" width="10" height="10" rx="2" fill="#111111" opacity="1">
   <animate attributeName="opacity" values="1;1;0.12;0.12;1;1" keyTimes="0;0.18;0.24;0.58;0.64;1" dur="12s" repeatCount="indefinite"/>
 </rect>
-<rect class="grid-cell" x="167" y="160" width="10" height="10" rx="2" fill="#111111" opacity="1">
+<rect class="grid-cell" x="167" y="160" width="10" height="10" rx="2" fill="#252525" opacity="1">
   <animate attributeName="opacity" values="1;1;0.12;0.12;1;1" keyTimes="0;0.18;0.24;0.58;0.64;1" dur="12s" repeatCount="indefinite"/>
 </rect>
 <rect class="grid-cell" x="167" y="173" width="10" height="10" rx="2" fill="#111111" opacity="1">
@@ -244,19 +244,19 @@
 <rect class="grid-cell" x="180.5" y="121" width="10" height="10" rx="2" fill="#111111" opacity="1">
   <animate attributeName="opacity" values="1;1;0.12;0.12;1;1" keyTimes="0;0.18;0.24;0.58;0.64;1" dur="12s" repeatCount="indefinite"/>
 </rect>
-<rect class="grid-cell" x="180.5" y="134" width="10" height="10" rx="2" fill="#252525" opacity="1">
+<rect class="grid-cell" x="180.5" y="134" width="10" height="10" rx="2" fill="#111111" opacity="1">
   <animate attributeName="opacity" values="1;1;0.12;0.12;1;1" keyTimes="0;0.18;0.24;0.58;0.64;1" dur="12s" repeatCount="indefinite"/>
 </rect>
 <rect class="grid-cell" x="180.5" y="147" width="10" height="10" rx="2" fill="#111111" opacity="1">
   <animate attributeName="opacity" values="1;1;0.12;0.12;1;1" keyTimes="0;0.18;0.24;0.58;0.64;1" dur="12s" repeatCount="indefinite"/>
 </rect>
-<rect class="grid-cell" x="180.5" y="160" width="10" height="10" rx="2" fill="#888888" opacity="1">
+<rect class="grid-cell" x="180.5" y="160" width="10" height="10" rx="2" fill="#111111" opacity="1">
   <animate attributeName="opacity" values="1;1;0.12;0.12;1;1" keyTimes="0;0.18;0.24;0.58;0.64;1" dur="12s" repeatCount="indefinite"/>
 </rect>
 <rect class="grid-cell" x="180.5" y="173" width="10" height="10" rx="2" fill="#111111" opacity="1">
   <animate attributeName="opacity" values="1;1;0.12;0.12;1;1" keyTimes="0;0.18;0.24;0.58;0.64;1" dur="12s" repeatCount="indefinite"/>
 </rect>
-<rect class="grid-cell" x="180.5" y="186" width="10" height="10" rx="2" fill="#252525" opacity="1">
+<rect class="grid-cell" x="180.5" y="186" width="10" height="10" rx="2" fill="#111111" opacity="1">
   <animate attributeName="opacity" values="1;1;0.12;0.12;1;1" keyTimes="0;0.18;0.24;0.58;0.64;1" dur="12s" repeatCount="indefinite"/>
 </rect>
 <rect class="grid-cell" x="194" y="108" width="10" height="10" rx="2" fill="#111111" opacity="1">
@@ -265,7 +265,7 @@
 <rect class="grid-cell" x="194" y="121" width="10" height="10" rx="2" fill="#111111" opacity="1">
   <animate attributeName="opacity" values="1;1;0.12;0.12;1;1" keyTimes="0;0.18;0.24;0.58;0.64;1" dur="12s" repeatCount="indefinite"/>
 </rect>
-<rect class="grid-cell" x="194" y="134" width="10" height="10" rx="2" fill="#555555" opacity="1">
+<rect class="grid-cell" x="194" y="134" width="10" height="10" rx="2" fill="#111111" opacity="1">
   <animate attributeName="opacity" values="1;1;0.12;0.12;1;1" keyTimes="0;0.18;0.24;0.58;0.64;1" dur="12s" repeatCount="indefinite"/>
 </rect>
 <rect class="grid-cell" x="194" y="147" width="10" height="10" rx="2" fill="#111111" opacity="1">
@@ -274,7 +274,7 @@
 <rect class="grid-cell" x="194" y="160" width="10" height="10" rx="2" fill="#111111" opacity="1">
   <animate attributeName="opacity" values="1;1;0.12;0.12;1;1" keyTimes="0;0.18;0.24;0.58;0.64;1" dur="12s" repeatCount="indefinite"/>
 </rect>
-<rect class="grid-cell" x="194" y="173" width="10" height="10" rx="2" fill="#252525" opacity="1">
+<rect class="grid-cell" x="194" y="173" width="10" height="10" rx="2" fill="#888888" opacity="1">
   <animate attributeName="opacity" values="1;1;0.12;0.12;1;1" keyTimes="0;0.18;0.24;0.58;0.64;1" dur="12s" repeatCount="indefinite"/>
 </rect>
 <rect class="grid-cell" x="194" y="186" width="10" height="10" rx="2" fill="#111111" opacity="1">
@@ -283,19 +283,19 @@
 <rect class="grid-cell" x="207.5" y="108" width="10" height="10" rx="2" fill="#111111" opacity="1">
   <animate attributeName="opacity" values="1;1;0.12;0.12;1;1" keyTimes="0;0.18;0.24;0.58;0.64;1" dur="12s" repeatCount="indefinite"/>
 </rect>
-<rect class="grid-cell" x="207.5" y="121" width="10" height="10" rx="2" fill="#555555" opacity="1">
+<rect class="grid-cell" x="207.5" y="121" width="10" height="10" rx="2" fill="#888888" opacity="1">
   <animate attributeName="opacity" values="1;1;0.12;0.12;1;1" keyTimes="0;0.18;0.24;0.58;0.64;1" dur="12s" repeatCount="indefinite"/>
 </rect>
 <rect class="grid-cell" x="207.5" y="134" width="10" height="10" rx="2" fill="#111111" opacity="1">
   <animate attributeName="opacity" values="1;1;0.12;0.12;1;1" keyTimes="0;0.18;0.24;0.58;0.64;1" dur="12s" repeatCount="indefinite"/>
 </rect>
-<rect class="grid-cell" x="207.5" y="147" width="10" height="10" rx="2" fill="#111111" opacity="1">
+<rect class="grid-cell" x="207.5" y="147" width="10" height="10" rx="2" fill="#888888" opacity="1">
   <animate attributeName="opacity" values="1;1;0.12;0.12;1;1" keyTimes="0;0.18;0.24;0.58;0.64;1" dur="12s" repeatCount="indefinite"/>
 </rect>
 <rect class="grid-cell" x="207.5" y="160" width="10" height="10" rx="2" fill="#111111" opacity="1">
   <animate attributeName="opacity" values="1;1;0.12;0.12;1;1" keyTimes="0;0.18;0.24;0.58;0.64;1" dur="12s" repeatCount="indefinite"/>
 </rect>
-<rect class="grid-cell" x="207.5" y="173" width="10" height="10" rx="2" fill="#555555" opacity="1">
+<rect class="grid-cell" x="207.5" y="173" width="10" height="10" rx="2" fill="#111111" opacity="1">
   <animate attributeName="opacity" values="1;1;0.12;0.12;1;1" keyTimes="0;0.18;0.24;0.58;0.64;1" dur="12s" repeatCount="indefinite"/>
 </rect>
 <rect class="grid-cell" x="207.5" y="186" width="10" height="10" rx="2" fill="#111111" opacity="1">
@@ -304,7 +304,7 @@
 <rect class="grid-cell" x="221" y="108" width="10" height="10" rx="2" fill="#111111" opacity="1">
   <animate attributeName="opacity" values="1;1;0.12;0.12;1;1" keyTimes="0;0.18;0.24;0.58;0.64;1" dur="12s" repeatCount="indefinite"/>
 </rect>
-<rect class="grid-cell" x="221" y="121" width="10" height="10" rx="2" fill="#888888" opacity="1">
+<rect class="grid-cell" x="221" y="121" width="10" height="10" rx="2" fill="#111111" opacity="1">
   <animate attributeName="opacity" values="1;1;0.12;0.12;1;1" keyTimes="0;0.18;0.24;0.58;0.64;1" dur="12s" repeatCount="indefinite"/>
 </rect>
 <rect class="grid-cell" x="221" y="134" width="10" height="10" rx="2" fill="#111111" opacity="1">
@@ -313,7 +313,7 @@
 <rect class="grid-cell" x="221" y="147" width="10" height="10" rx="2" fill="#111111" opacity="1">
   <animate attributeName="opacity" values="1;1;0.12;0.12;1;1" keyTimes="0;0.18;0.24;0.58;0.64;1" dur="12s" repeatCount="indefinite"/>
 </rect>
-<rect class="grid-cell" x="221" y="160" width="10" height="10" rx="2" fill="#555555" opacity="1">
+<rect class="grid-cell" x="221" y="160" width="10" height="10" rx="2" fill="#111111" opacity="1">
   <animate attributeName="opacity" values="1;1;0.12;0.12;1;1" keyTimes="0;0.18;0.24;0.58;0.64;1" dur="12s" repeatCount="indefinite"/>
 </rect>
 <rect class="grid-cell" x="221" y="173" width="10" height="10" rx="2" fill="#111111" opacity="1">
@@ -328,13 +328,13 @@
 <rect class="grid-cell" x="234.5" y="121" width="10" height="10" rx="2" fill="#111111" opacity="1">
   <animate attributeName="opacity" values="1;1;0.12;0.12;1;1" keyTimes="0;0.18;0.24;0.58;0.64;1" dur="12s" repeatCount="indefinite"/>
 </rect>
-<rect class="grid-cell" x="234.5" y="134" width="10" height="10" rx="2" fill="#252525" opacity="1">
+<rect class="grid-cell" x="234.5" y="134" width="10" height="10" rx="2" fill="#888888" opacity="1">
   <animate attributeName="opacity" values="1;1;0.12;0.12;1;1" keyTimes="0;0.18;0.24;0.58;0.64;1" dur="12s" repeatCount="indefinite"/>
 </rect>
 <rect class="grid-cell" x="234.5" y="147" width="10" height="10" rx="2" fill="#111111" opacity="1">
   <animate attributeName="opacity" values="1;1;0.12;0.12;1;1" keyTimes="0;0.18;0.24;0.58;0.64;1" dur="12s" repeatCount="indefinite"/>
 </rect>
-<rect class="grid-cell" x="234.5" y="160" width="10" height="10" rx="2" fill="#888888" opacity="1">
+<rect class="grid-cell" x="234.5" y="160" width="10" height="10" rx="2" fill="#111111" opacity="1">
   <animate attributeName="opacity" values="1;1;0.12;0.12;1;1" keyTimes="0;0.18;0.24;0.58;0.64;1" dur="12s" repeatCount="indefinite"/>
 </rect>
 <rect class="grid-cell" x="234.5" y="173" width="10" height="10" rx="2" fill="#111111" opacity="1">
@@ -349,16 +349,16 @@
 <rect class="grid-cell" x="248" y="121" width="10" height="10" rx="2" fill="#111111" opacity="1">
   <animate attributeName="opacity" values="1;1;0.12;0.12;1;1" keyTimes="0;0.18;0.24;0.58;0.64;1" dur="12s" repeatCount="indefinite"/>
 </rect>
-<rect class="grid-cell" x="248" y="134" width="10" height="10" rx="2" fill="#555555" opacity="1">
+<rect class="grid-cell" x="248" y="134" width="10" height="10" rx="2" fill="#cfcfcf" opacity="1">
   <animate attributeName="opacity" values="1;1;0.12;0.12;1;1" keyTimes="0;0.18;0.24;0.58;0.64;1" dur="12s" repeatCount="indefinite"/>
 </rect>
-<rect class="grid-cell" x="248" y="147" width="10" height="10" rx="2" fill="#111111" opacity="1">
+<rect class="grid-cell" x="248" y="147" width="10" height="10" rx="2" fill="#cfcfcf" opacity="1">
   <animate attributeName="opacity" values="1;1;0.12;0.12;1;1" keyTimes="0;0.18;0.24;0.58;0.64;1" dur="12s" repeatCount="indefinite"/>
 </rect>
-<rect class="grid-cell" x="248" y="160" width="10" height="10" rx="2" fill="#111111" opacity="1">
+<rect class="grid-cell" x="248" y="160" width="10" height="10" rx="2" fill="#cfcfcf" opacity="1">
   <animate attributeName="opacity" values="1;1;0.12;0.12;1;1" keyTimes="0;0.18;0.24;0.58;0.64;1" dur="12s" repeatCount="indefinite"/>
 </rect>
-<rect class="grid-cell" x="248" y="173" width="10" height="10" rx="2" fill="#252525" opacity="1">
+<rect class="grid-cell" x="248" y="173" width="10" height="10" rx="2" fill="#111111" opacity="1">
   <animate attributeName="opacity" values="1;1;0.12;0.12;1;1" keyTimes="0;0.18;0.24;0.58;0.64;1" dur="12s" repeatCount="indefinite"/>
 </rect>
 <rect class="grid-cell" x="248" y="186" width="10" height="10" rx="2" fill="#111111" opacity="1">
@@ -367,19 +367,19 @@
 <rect class="grid-cell" x="261.5" y="108" width="10" height="10" rx="2" fill="#111111" opacity="1">
   <animate attributeName="opacity" values="1;1;0.12;0.12;1;1" keyTimes="0;0.18;0.24;0.58;0.64;1" dur="12s" repeatCount="indefinite"/>
 </rect>
-<rect class="grid-cell" x="261.5" y="121" width="10" height="10" rx="2" fill="#555555" opacity="1">
+<rect class="grid-cell" x="261.5" y="121" width="10" height="10" rx="2" fill="#111111" opacity="1">
   <animate attributeName="opacity" values="1;1;0.12;0.12;1;1" keyTimes="0;0.18;0.24;0.58;0.64;1" dur="12s" repeatCount="indefinite"/>
 </rect>
-<rect class="grid-cell" x="261.5" y="134" width="10" height="10" rx="2" fill="#111111" opacity="1">
+<rect class="grid-cell" x="261.5" y="134" width="10" height="10" rx="2" fill="#cfcfcf" opacity="1">
   <animate attributeName="opacity" values="1;1;0.12;0.12;1;1" keyTimes="0;0.18;0.24;0.58;0.64;1" dur="12s" repeatCount="indefinite"/>
 </rect>
-<rect class="grid-cell" x="261.5" y="147" width="10" height="10" rx="2" fill="#111111" opacity="1">
+<rect class="grid-cell" x="261.5" y="147" width="10" height="10" rx="2" fill="#cfcfcf" opacity="1">
   <animate attributeName="opacity" values="1;1;0.12;0.12;1;1" keyTimes="0;0.18;0.24;0.58;0.64;1" dur="12s" repeatCount="indefinite"/>
 </rect>
 <rect class="grid-cell" x="261.5" y="160" width="10" height="10" rx="2" fill="#111111" opacity="1">
   <animate attributeName="opacity" values="1;1;0.12;0.12;1;1" keyTimes="0;0.18;0.24;0.58;0.64;1" dur="12s" repeatCount="indefinite"/>
 </rect>
-<rect class="grid-cell" x="261.5" y="173" width="10" height="10" rx="2" fill="#555555" opacity="1">
+<rect class="grid-cell" x="261.5" y="173" width="10" height="10" rx="2" fill="#cfcfcf" opacity="1">
   <animate attributeName="opacity" values="1;1;0.12;0.12;1;1" keyTimes="0;0.18;0.24;0.58;0.64;1" dur="12s" repeatCount="indefinite"/>
 </rect>
 <rect class="grid-cell" x="261.5" y="186" width="10" height="10" rx="2" fill="#111111" opacity="1">
@@ -388,16 +388,16 @@
 <rect class="grid-cell" x="275" y="108" width="10" height="10" rx="2" fill="#111111" opacity="1">
   <animate attributeName="opacity" values="1;1;0.12;0.12;1;1" keyTimes="0;0.18;0.24;0.58;0.64;1" dur="12s" repeatCount="indefinite"/>
 </rect>
-<rect class="grid-cell" x="275" y="121" width="10" height="10" rx="2" fill="#888888" opacity="1">
+<rect class="grid-cell" x="275" y="121" width="10" height="10" rx="2" fill="#111111" opacity="1">
   <animate attributeName="opacity" values="1;1;0.12;0.12;1;1" keyTimes="0;0.18;0.24;0.58;0.64;1" dur="12s" repeatCount="indefinite"/>
 </rect>
 <rect class="grid-cell" x="275" y="134" width="10" height="10" rx="2" fill="#111111" opacity="1">
   <animate attributeName="opacity" values="1;1;0.12;0.12;1;1" keyTimes="0;0.18;0.24;0.58;0.64;1" dur="12s" repeatCount="indefinite"/>
 </rect>
-<rect class="grid-cell" x="275" y="147" width="10" height="10" rx="2" fill="#111111" opacity="1">
+<rect class="grid-cell" x="275" y="147" width="10" height="10" rx="2" fill="#cfcfcf" opacity="1">
   <animate attributeName="opacity" values="1;1;0.12;0.12;1;1" keyTimes="0;0.18;0.24;0.58;0.64;1" dur="12s" repeatCount="indefinite"/>
 </rect>
-<rect class="grid-cell" x="275" y="160" width="10" height="10" rx="2" fill="#555555" opacity="1">
+<rect class="grid-cell" x="275" y="160" width="10" height="10" rx="2" fill="#888888" opacity="1">
   <animate attributeName="opacity" values="1;1;0.12;0.12;1;1" keyTimes="0;0.18;0.24;0.58;0.64;1" dur="12s" repeatCount="indefinite"/>
 </rect>
 <rect class="grid-cell" x="275" y="173" width="10" height="10" rx="2" fill="#111111" opacity="1">
@@ -406,19 +406,19 @@
 <rect class="grid-cell" x="275" y="186" width="10" height="10" rx="2" fill="#111111" opacity="1">
   <animate attributeName="opacity" values="1;1;0.12;0.12;1;1" keyTimes="0;0.18;0.24;0.58;0.64;1" dur="12s" repeatCount="indefinite"/>
 </rect>
-<rect class="grid-cell" x="288.5" y="108" width="10" height="10" rx="2" fill="#888888" opacity="1">
+<rect class="grid-cell" x="288.5" y="108" width="10" height="10" rx="2" fill="#111111" opacity="1">
   <animate attributeName="opacity" values="1;1;0.12;0.12;1;1" keyTimes="0;0.18;0.24;0.58;0.64;1" dur="12s" repeatCount="indefinite"/>
 </rect>
-<rect class="grid-cell" x="288.5" y="121" width="10" height="10" rx="2" fill="#111111" opacity="1">
+<rect class="grid-cell" x="288.5" y="121" width="10" height="10" rx="2" fill="#555555" opacity="1">
   <animate attributeName="opacity" values="1;1;0.12;0.12;1;1" keyTimes="0;0.18;0.24;0.58;0.64;1" dur="12s" repeatCount="indefinite"/>
 </rect>
-<rect class="grid-cell" x="288.5" y="134" width="10" height="10" rx="2" fill="#252525" opacity="1">
+<rect class="grid-cell" x="288.5" y="134" width="10" height="10" rx="2" fill="#111111" opacity="1">
   <animate attributeName="opacity" values="1;1;0.12;0.12;1;1" keyTimes="0;0.18;0.24;0.58;0.64;1" dur="12s" repeatCount="indefinite"/>
 </rect>
 <rect class="grid-cell" x="288.5" y="147" width="10" height="10" rx="2" fill="#111111" opacity="1">
   <animate attributeName="opacity" values="1;1;0.12;0.12;1;1" keyTimes="0;0.18;0.24;0.58;0.64;1" dur="12s" repeatCount="indefinite"/>
 </rect>
-<rect class="grid-cell" x="288.5" y="160" width="10" height="10" rx="2" fill="#888888" opacity="1">
+<rect class="grid-cell" x="288.5" y="160" width="10" height="10" rx="2" fill="#111111" opacity="1">
   <animate attributeName="opacity" values="1;1;0.12;0.12;1;1" keyTimes="0;0.18;0.24;0.58;0.64;1" dur="12s" repeatCount="indefinite"/>
 </rect>
 <rect class="grid-cell" x="288.5" y="173" width="10" height="10" rx="2" fill="#111111" opacity="1">
@@ -436,13 +436,13 @@
 <rect class="grid-cell" x="302" y="134" width="10" height="10" rx="2" fill="#111111" opacity="1">
   <animate attributeName="opacity" values="1;1;0.12;0.12;1;1" keyTimes="0;0.18;0.24;0.58;0.64;1" dur="12s" repeatCount="indefinite"/>
 </rect>
-<rect class="grid-cell" x="302" y="147" width="10" height="10" rx="2" fill="#888888" opacity="1">
+<rect class="grid-cell" x="302" y="147" width="10" height="10" rx="2" fill="#111111" opacity="1">
   <animate attributeName="opacity" values="1;1;0.12;0.12;1;1" keyTimes="0;0.18;0.24;0.58;0.64;1" dur="12s" repeatCount="indefinite"/>
 </rect>
-<rect class="grid-cell" x="302" y="160" width="10" height="10" rx="2" fill="#111111" opacity="1">
+<rect class="grid-cell" x="302" y="160" width="10" height="10" rx="2" fill="#888888" opacity="1">
   <animate attributeName="opacity" values="1;1;0.12;0.12;1;1" keyTimes="0;0.18;0.24;0.58;0.64;1" dur="12s" repeatCount="indefinite"/>
 </rect>
-<rect class="grid-cell" x="302" y="173" width="10" height="10" rx="2" fill="#252525" opacity="1">
+<rect class="grid-cell" x="302" y="173" width="10" height="10" rx="2" fill="#111111" opacity="1">
   <animate attributeName="opacity" values="1;1;0.12;0.12;1;1" keyTimes="0;0.18;0.24;0.58;0.64;1" dur="12s" repeatCount="indefinite"/>
 </rect>
 <rect class="grid-cell" x="302" y="186" width="10" height="10" rx="2" fill="#111111" opacity="1">
@@ -451,28 +451,28 @@
 <rect class="grid-cell" x="315.5" y="108" width="10" height="10" rx="2" fill="#111111" opacity="1">
   <animate attributeName="opacity" values="1;1;0.12;0.12;1;1" keyTimes="0;0.18;0.24;0.58;0.64;1" dur="12s" repeatCount="indefinite"/>
 </rect>
-<rect class="grid-cell" x="315.5" y="121" width="10" height="10" rx="2" fill="#555555" opacity="1">
+<rect class="grid-cell" x="315.5" y="121" width="10" height="10" rx="2" fill="#cfcfcf" opacity="1">
   <animate attributeName="opacity" values="1;1;0.12;0.12;1;1" keyTimes="0;0.18;0.24;0.58;0.64;1" dur="12s" repeatCount="indefinite"/>
 </rect>
-<rect class="grid-cell" x="315.5" y="134" width="10" height="10" rx="2" fill="#111111" opacity="1">
+<rect class="grid-cell" x="315.5" y="134" width="10" height="10" rx="2" fill="#cfcfcf" opacity="1">
   <animate attributeName="opacity" values="1;1;0.12;0.12;1;1" keyTimes="0;0.18;0.24;0.58;0.64;1" dur="12s" repeatCount="indefinite"/>
 </rect>
 <rect class="grid-cell" x="315.5" y="147" width="10" height="10" rx="2" fill="#111111" opacity="1">
   <animate attributeName="opacity" values="1;1;0.12;0.12;1;1" keyTimes="0;0.18;0.24;0.58;0.64;1" dur="12s" repeatCount="indefinite"/>
 </rect>
-<rect class="grid-cell" x="315.5" y="160" width="10" height="10" rx="2" fill="#111111" opacity="1">
+<rect class="grid-cell" x="315.5" y="160" width="10" height="10" rx="2" fill="#cfcfcf" opacity="1">
   <animate attributeName="opacity" values="1;1;0.12;0.12;1;1" keyTimes="0;0.18;0.24;0.58;0.64;1" dur="12s" repeatCount="indefinite"/>
 </rect>
-<rect class="grid-cell" x="315.5" y="173" width="10" height="10" rx="2" fill="#111111" opacity="1">
+<rect class="grid-cell" x="315.5" y="173" width="10" height="10" rx="2" fill="#555555" opacity="1">
   <animate attributeName="opacity" values="1;1;0.12;0.12;1;1" keyTimes="0;0.18;0.24;0.58;0.64;1" dur="12s" repeatCount="indefinite"/>
 </rect>
-<rect class="grid-cell" x="315.5" y="186" width="10" height="10" rx="2" fill="#888888" opacity="1">
+<rect class="grid-cell" x="315.5" y="186" width="10" height="10" rx="2" fill="#111111" opacity="1">
   <animate attributeName="opacity" values="1;1;0.12;0.12;1;1" keyTimes="0;0.18;0.24;0.58;0.64;1" dur="12s" repeatCount="indefinite"/>
 </rect>
 <rect class="grid-cell" x="329" y="108" width="10" height="10" rx="2" fill="#111111" opacity="1">
   <animate attributeName="opacity" values="1;1;0.12;0.12;1;1" keyTimes="0;0.18;0.24;0.58;0.64;1" dur="12s" repeatCount="indefinite"/>
 </rect>
-<rect class="grid-cell" x="329" y="121" width="10" height="10" rx="2" fill="#888888" opacity="1">
+<rect class="grid-cell" x="329" y="121" width="10" height="10" rx="2" fill="#111111" opacity="1">
   <animate attributeName="opacity" values="1;1;0.12;0.12;1;1" keyTimes="0;0.18;0.24;0.58;0.64;1" dur="12s" repeatCount="indefinite"/>
 </rect>
 <rect class="grid-cell" x="329" y="134" width="10" height="10" rx="2" fill="#111111" opacity="1">
@@ -490,22 +490,22 @@
 <rect class="grid-cell" x="329" y="186" width="10" height="10" rx="2" fill="#111111" opacity="1">
   <animate attributeName="opacity" values="1;1;0.12;0.12;1;1" keyTimes="0;0.18;0.24;0.58;0.64;1" dur="12s" repeatCount="indefinite"/>
 </rect>
-<rect class="grid-cell" x="342.5" y="108" width="10" height="10" rx="2" fill="#888888" opacity="1">
+<rect class="grid-cell" x="342.5" y="108" width="10" height="10" rx="2" fill="#111111" opacity="1">
   <animate attributeName="opacity" values="1;1;0.12;0.12;1;1" keyTimes="0;0.18;0.24;0.58;0.64;1" dur="12s" repeatCount="indefinite"/>
 </rect>
 <rect class="grid-cell" x="342.5" y="121" width="10" height="10" rx="2" fill="#111111" opacity="1">
   <animate attributeName="opacity" values="1;1;0.12;0.12;1;1" keyTimes="0;0.18;0.24;0.58;0.64;1" dur="12s" repeatCount="indefinite"/>
 </rect>
-<rect class="grid-cell" x="342.5" y="134" width="10" height="10" rx="2" fill="#252525" opacity="1">
+<rect class="grid-cell" x="342.5" y="134" width="10" height="10" rx="2" fill="#111111" opacity="1">
   <animate attributeName="opacity" values="1;1;0.12;0.12;1;1" keyTimes="0;0.18;0.24;0.58;0.64;1" dur="12s" repeatCount="indefinite"/>
 </rect>
-<rect class="grid-cell" x="342.5" y="147" width="10" height="10" rx="2" fill="#111111" opacity="1">
+<rect class="grid-cell" x="342.5" y="147" width="10" height="10" rx="2" fill="#555555" opacity="1">
   <animate attributeName="opacity" values="1;1;0.12;0.12;1;1" keyTimes="0;0.18;0.24;0.58;0.64;1" dur="12s" repeatCount="indefinite"/>
 </rect>
-<rect class="grid-cell" x="342.5" y="160" width="10" height="10" rx="2" fill="#888888" opacity="1">
+<rect class="grid-cell" x="342.5" y="160" width="10" height="10" rx="2" fill="#111111" opacity="1">
   <animate attributeName="opacity" values="1;1;0.12;0.12;1;1" keyTimes="0;0.18;0.24;0.58;0.64;1" dur="12s" repeatCount="indefinite"/>
 </rect>
-<rect class="grid-cell" x="342.5" y="173" width="10" height="10" rx="2" fill="#111111" opacity="1">
+<rect class="grid-cell" x="342.5" y="173" width="10" height="10" rx="2" fill="#555555" opacity="1">
   <animate attributeName="opacity" values="1;1;0.12;0.12;1;1" keyTimes="0;0.18;0.24;0.58;0.64;1" dur="12s" repeatCount="indefinite"/>
 </rect>
 <rect class="grid-cell" x="342.5" y="186" width="10" height="10" rx="2" fill="#111111" opacity="1">
@@ -520,13 +520,13 @@
 <rect class="grid-cell" x="356" y="134" width="10" height="10" rx="2" fill="#111111" opacity="1">
   <animate attributeName="opacity" values="1;1;0.12;0.12;1;1" keyTimes="0;0.18;0.24;0.58;0.64;1" dur="12s" repeatCount="indefinite"/>
 </rect>
-<rect class="grid-cell" x="356" y="147" width="10" height="10" rx="2" fill="#888888" opacity="1">
+<rect class="grid-cell" x="356" y="147" width="10" height="10" rx="2" fill="#111111" opacity="1">
   <animate attributeName="opacity" values="1;1;0.12;0.12;1;1" keyTimes="0;0.18;0.24;0.58;0.64;1" dur="12s" repeatCount="indefinite"/>
 </rect>
 <rect class="grid-cell" x="356" y="160" width="10" height="10" rx="2" fill="#111111" opacity="1">
   <animate attributeName="opacity" values="1;1;0.12;0.12;1;1" keyTimes="0;0.18;0.24;0.58;0.64;1" dur="12s" repeatCount="indefinite"/>
 </rect>
-<rect class="grid-cell" x="356" y="173" width="10" height="10" rx="2" fill="#252525" opacity="1">
+<rect class="grid-cell" x="356" y="173" width="10" height="10" rx="2" fill="#111111" opacity="1">
   <animate attributeName="opacity" values="1;1;0.12;0.12;1;1" keyTimes="0;0.18;0.24;0.58;0.64;1" dur="12s" repeatCount="indefinite"/>
 </rect>
 <rect class="grid-cell" x="356" y="186" width="10" height="10" rx="2" fill="#111111" opacity="1">
@@ -535,7 +535,7 @@
 <rect class="grid-cell" x="369.5" y="108" width="10" height="10" rx="2" fill="#111111" opacity="1">
   <animate attributeName="opacity" values="1;1;0.12;0.12;1;1" keyTimes="0;0.18;0.24;0.58;0.64;1" dur="12s" repeatCount="indefinite"/>
 </rect>
-<rect class="grid-cell" x="369.5" y="121" width="10" height="10" rx="2" fill="#555555" opacity="1">
+<rect class="grid-cell" x="369.5" y="121" width="10" height="10" rx="2" fill="#111111" opacity="1">
   <animate attributeName="opacity" values="1;1;0.12;0.12;1;1" keyTimes="0;0.18;0.24;0.58;0.64;1" dur="12s" repeatCount="indefinite"/>
 </rect>
 <rect class="grid-cell" x="369.5" y="134" width="10" height="10" rx="2" fill="#111111" opacity="1">
@@ -550,46 +550,46 @@
 <rect class="grid-cell" x="369.5" y="173" width="10" height="10" rx="2" fill="#111111" opacity="1">
   <animate attributeName="opacity" values="1;1;0.12;0.12;1;1" keyTimes="0;0.18;0.24;0.58;0.64;1" dur="12s" repeatCount="indefinite"/>
 </rect>
-<rect class="grid-cell" x="369.5" y="186" width="10" height="10" rx="2" fill="#888888" opacity="1">
+<rect class="grid-cell" x="369.5" y="186" width="10" height="10" rx="2" fill="#111111" opacity="1">
   <animate attributeName="opacity" values="1;1;0.12;0.12;1;1" keyTimes="0;0.18;0.24;0.58;0.64;1" dur="12s" repeatCount="indefinite"/>
 </rect>
 <rect class="grid-cell" x="383" y="108" width="10" height="10" rx="2" fill="#111111" opacity="1">
   <animate attributeName="opacity" values="1;1;0.12;0.12;1;1" keyTimes="0;0.18;0.24;0.58;0.64;1" dur="12s" repeatCount="indefinite"/>
 </rect>
-<rect class="grid-cell" x="383" y="121" width="10" height="10" rx="2" fill="#111111" opacity="1">
+<rect class="grid-cell" x="383" y="121" width="10" height="10" rx="2" fill="#cfcfcf" opacity="1">
   <animate attributeName="opacity" values="1;1;0.12;0.12;1;1" keyTimes="0;0.18;0.24;0.58;0.64;1" dur="12s" repeatCount="indefinite"/>
 </rect>
-<rect class="grid-cell" x="383" y="134" width="10" height="10" rx="2" fill="#111111" opacity="1">
+<rect class="grid-cell" x="383" y="134" width="10" height="10" rx="2" fill="#cfcfcf" opacity="1">
   <animate attributeName="opacity" values="1;1;0.12;0.12;1;1" keyTimes="0;0.18;0.24;0.58;0.64;1" dur="12s" repeatCount="indefinite"/>
 </rect>
-<rect class="grid-cell" x="383" y="147" width="10" height="10" rx="2" fill="#111111" opacity="1">
+<rect class="grid-cell" x="383" y="147" width="10" height="10" rx="2" fill="#cfcfcf" opacity="1">
   <animate attributeName="opacity" values="1;1;0.12;0.12;1;1" keyTimes="0;0.18;0.24;0.58;0.64;1" dur="12s" repeatCount="indefinite"/>
 </rect>
 <rect class="grid-cell" x="383" y="160" width="10" height="10" rx="2" fill="#555555" opacity="1">
   <animate attributeName="opacity" values="1;1;0.12;0.12;1;1" keyTimes="0;0.18;0.24;0.58;0.64;1" dur="12s" repeatCount="indefinite"/>
 </rect>
-<rect class="grid-cell" x="383" y="173" width="10" height="10" rx="2" fill="#111111" opacity="1">
+<rect class="grid-cell" x="383" y="173" width="10" height="10" rx="2" fill="#cfcfcf" opacity="1">
   <animate attributeName="opacity" values="1;1;0.12;0.12;1;1" keyTimes="0;0.18;0.24;0.58;0.64;1" dur="12s" repeatCount="indefinite"/>
 </rect>
 <rect class="grid-cell" x="383" y="186" width="10" height="10" rx="2" fill="#111111" opacity="1">
   <animate attributeName="opacity" values="1;1;0.12;0.12;1;1" keyTimes="0;0.18;0.24;0.58;0.64;1" dur="12s" repeatCount="indefinite"/>
 </rect>
-<rect class="grid-cell" x="396.5" y="108" width="10" height="10" rx="2" fill="#888888" opacity="1">
+<rect class="grid-cell" x="396.5" y="108" width="10" height="10" rx="2" fill="#111111" opacity="1">
   <animate attributeName="opacity" values="1;1;0.12;0.12;1;1" keyTimes="0;0.18;0.24;0.58;0.64;1" dur="12s" repeatCount="indefinite"/>
 </rect>
-<rect class="grid-cell" x="396.5" y="121" width="10" height="10" rx="2" fill="#111111" opacity="1">
+<rect class="grid-cell" x="396.5" y="121" width="10" height="10" rx="2" fill="#cfcfcf" opacity="1">
   <animate attributeName="opacity" values="1;1;0.12;0.12;1;1" keyTimes="0;0.18;0.24;0.58;0.64;1" dur="12s" repeatCount="indefinite"/>
 </rect>
-<rect class="grid-cell" x="396.5" y="134" width="10" height="10" rx="2" fill="#252525" opacity="1">
+<rect class="grid-cell" x="396.5" y="134" width="10" height="10" rx="2" fill="#555555" opacity="1">
   <animate attributeName="opacity" values="1;1;0.12;0.12;1;1" keyTimes="0;0.18;0.24;0.58;0.64;1" dur="12s" repeatCount="indefinite"/>
 </rect>
 <rect class="grid-cell" x="396.5" y="147" width="10" height="10" rx="2" fill="#111111" opacity="1">
   <animate attributeName="opacity" values="1;1;0.12;0.12;1;1" keyTimes="0;0.18;0.24;0.58;0.64;1" dur="12s" repeatCount="indefinite"/>
 </rect>
-<rect class="grid-cell" x="396.5" y="160" width="10" height="10" rx="2" fill="#111111" opacity="1">
+<rect class="grid-cell" x="396.5" y="160" width="10" height="10" rx="2" fill="#555555" opacity="1">
   <animate attributeName="opacity" values="1;1;0.12;0.12;1;1" keyTimes="0;0.18;0.24;0.58;0.64;1" dur="12s" repeatCount="indefinite"/>
 </rect>
-<rect class="grid-cell" x="396.5" y="173" width="10" height="10" rx="2" fill="#111111" opacity="1">
+<rect class="grid-cell" x="396.5" y="173" width="10" height="10" rx="2" fill="#555555" opacity="1">
   <animate attributeName="opacity" values="1;1;0.12;0.12;1;1" keyTimes="0;0.18;0.24;0.58;0.64;1" dur="12s" repeatCount="indefinite"/>
 </rect>
 <rect class="grid-cell" x="396.5" y="186" width="10" height="10" rx="2" fill="#111111" opacity="1">
@@ -598,19 +598,19 @@
 <rect class="grid-cell" x="410" y="108" width="10" height="10" rx="2" fill="#111111" opacity="1">
   <animate attributeName="opacity" values="1;1;0.12;0.12;1;1" keyTimes="0;0.18;0.24;0.58;0.64;1" dur="12s" repeatCount="indefinite"/>
 </rect>
-<rect class="grid-cell" x="410" y="121" width="10" height="10" rx="2" fill="#111111" opacity="1">
+<rect class="grid-cell" x="410" y="121" width="10" height="10" rx="2" fill="#555555" opacity="1">
   <animate attributeName="opacity" values="1;1;0.12;0.12;1;1" keyTimes="0;0.18;0.24;0.58;0.64;1" dur="12s" repeatCount="indefinite"/>
 </rect>
 <rect class="grid-cell" x="410" y="134" width="10" height="10" rx="2" fill="#111111" opacity="1">
   <animate attributeName="opacity" values="1;1;0.12;0.12;1;1" keyTimes="0;0.18;0.24;0.58;0.64;1" dur="12s" repeatCount="indefinite"/>
 </rect>
-<rect class="grid-cell" x="410" y="147" width="10" height="10" rx="2" fill="#888888" opacity="1">
+<rect class="grid-cell" x="410" y="147" width="10" height="10" rx="2" fill="#111111" opacity="1">
   <animate attributeName="opacity" values="1;1;0.12;0.12;1;1" keyTimes="0;0.18;0.24;0.58;0.64;1" dur="12s" repeatCount="indefinite"/>
 </rect>
 <rect class="grid-cell" x="410" y="160" width="10" height="10" rx="2" fill="#111111" opacity="1">
   <animate attributeName="opacity" values="1;1;0.12;0.12;1;1" keyTimes="0;0.18;0.24;0.58;0.64;1" dur="12s" repeatCount="indefinite"/>
 </rect>
-<rect class="grid-cell" x="410" y="173" width="10" height="10" rx="2" fill="#252525" opacity="1">
+<rect class="grid-cell" x="410" y="173" width="10" height="10" rx="2" fill="#111111" opacity="1">
   <animate attributeName="opacity" values="1;1;0.12;0.12;1;1" keyTimes="0;0.18;0.24;0.58;0.64;1" dur="12s" repeatCount="indefinite"/>
 </rect>
 <rect class="grid-cell" x="410" y="186" width="10" height="10" rx="2" fill="#111111" opacity="1">
@@ -619,7 +619,7 @@
 <rect class="grid-cell" x="423.5" y="108" width="10" height="10" rx="2" fill="#111111" opacity="1">
   <animate attributeName="opacity" values="1;1;0.12;0.12;1;1" keyTimes="0;0.18;0.24;0.58;0.64;1" dur="12s" repeatCount="indefinite"/>
 </rect>
-<rect class="grid-cell" x="423.5" y="121" width="10" height="10" rx="2" fill="#555555" opacity="1">
+<rect class="grid-cell" x="423.5" y="121" width="10" height="10" rx="2" fill="#111111" opacity="1">
   <animate attributeName="opacity" values="1;1;0.12;0.12;1;1" keyTimes="0;0.18;0.24;0.58;0.64;1" dur="12s" repeatCount="indefinite"/>
 </rect>
 <rect class="grid-cell" x="423.5" y="134" width="10" height="10" rx="2" fill="#111111" opacity="1">
@@ -631,22 +631,22 @@
 <rect class="grid-cell" x="423.5" y="160" width="10" height="10" rx="2" fill="#111111" opacity="1">
   <animate attributeName="opacity" values="1;1;0.12;0.12;1;1" keyTimes="0;0.18;0.24;0.58;0.64;1" dur="12s" repeatCount="indefinite"/>
 </rect>
-<rect class="grid-cell" x="423.5" y="173" width="10" height="10" rx="2" fill="#111111" opacity="1">
+<rect class="grid-cell" x="423.5" y="173" width="10" height="10" rx="2" fill="#555555" opacity="1">
   <animate attributeName="opacity" values="1;1;0.12;0.12;1;1" keyTimes="0;0.18;0.24;0.58;0.64;1" dur="12s" repeatCount="indefinite"/>
 </rect>
-<rect class="grid-cell" x="423.5" y="186" width="10" height="10" rx="2" fill="#888888" opacity="1">
+<rect class="grid-cell" x="423.5" y="186" width="10" height="10" rx="2" fill="#111111" opacity="1">
   <animate attributeName="opacity" values="1;1;0.12;0.12;1;1" keyTimes="0;0.18;0.24;0.58;0.64;1" dur="12s" repeatCount="indefinite"/>
 </rect>
 <rect class="grid-cell" x="437" y="108" width="10" height="10" rx="2" fill="#111111" opacity="1">
   <animate attributeName="opacity" values="1;1;0.12;0.12;1;1" keyTimes="0;0.18;0.24;0.58;0.64;1" dur="12s" repeatCount="indefinite"/>
 </rect>
-<rect class="grid-cell" x="437" y="121" width="10" height="10" rx="2" fill="#111111" opacity="1">
+<rect class="grid-cell" x="437" y="121" width="10" height="10" rx="2" fill="#555555" opacity="1">
   <animate attributeName="opacity" values="1;1;0.12;0.12;1;1" keyTimes="0;0.18;0.24;0.58;0.64;1" dur="12s" repeatCount="indefinite"/>
 </rect>
-<rect class="grid-cell" x="437" y="134" width="10" height="10" rx="2" fill="#111111" opacity="1">
+<rect class="grid-cell" x="437" y="134" width="10" height="10" rx="2" fill="#cfcfcf" opacity="1">
   <animate attributeName="opacity" values="1;1;0.12;0.12;1;1" keyTimes="0;0.18;0.24;0.58;0.64;1" dur="12s" repeatCount="indefinite"/>
 </rect>
-<rect class="grid-cell" x="437" y="147" width="10" height="10" rx="2" fill="#111111" opacity="1">
+<rect class="grid-cell" x="437" y="147" width="10" height="10" rx="2" fill="#555555" opacity="1">
   <animate attributeName="opacity" values="1;1;0.12;0.12;1;1" keyTimes="0;0.18;0.24;0.58;0.64;1" dur="12s" repeatCount="indefinite"/>
 </rect>
 <rect class="grid-cell" x="437" y="160" width="10" height="10" rx="2" fill="#555555" opacity="1">
@@ -658,22 +658,22 @@
 <rect class="grid-cell" x="437" y="186" width="10" height="10" rx="2" fill="#111111" opacity="1">
   <animate attributeName="opacity" values="1;1;0.12;0.12;1;1" keyTimes="0;0.18;0.24;0.58;0.64;1" dur="12s" repeatCount="indefinite"/>
 </rect>
-<rect class="grid-cell" x="450.5" y="108" width="10" height="10" rx="2" fill="#888888" opacity="1">
+<rect class="grid-cell" x="450.5" y="108" width="10" height="10" rx="2" fill="#111111" opacity="1">
   <animate attributeName="opacity" values="1;1;0.12;0.12;1;1" keyTimes="0;0.18;0.24;0.58;0.64;1" dur="12s" repeatCount="indefinite"/>
 </rect>
 <rect class="grid-cell" x="450.5" y="121" width="10" height="10" rx="2" fill="#111111" opacity="1">
   <animate attributeName="opacity" values="1;1;0.12;0.12;1;1" keyTimes="0;0.18;0.24;0.58;0.64;1" dur="12s" repeatCount="indefinite"/>
 </rect>
-<rect class="grid-cell" x="450.5" y="134" width="10" height="10" rx="2" fill="#252525" opacity="1">
+<rect class="grid-cell" x="450.5" y="134" width="10" height="10" rx="2" fill="#111111" opacity="1">
   <animate attributeName="opacity" values="1;1;0.12;0.12;1;1" keyTimes="0;0.18;0.24;0.58;0.64;1" dur="12s" repeatCount="indefinite"/>
 </rect>
 <rect class="grid-cell" x="450.5" y="147" width="10" height="10" rx="2" fill="#111111" opacity="1">
   <animate attributeName="opacity" values="1;1;0.12;0.12;1;1" keyTimes="0;0.18;0.24;0.58;0.64;1" dur="12s" repeatCount="indefinite"/>
 </rect>
-<rect class="grid-cell" x="450.5" y="160" width="10" height="10" rx="2" fill="#111111" opacity="1">
+<rect class="grid-cell" x="450.5" y="160" width="10" height="10" rx="2" fill="#cfcfcf" opacity="1">
   <animate attributeName="opacity" values="1;1;0.12;0.12;1;1" keyTimes="0;0.18;0.24;0.58;0.64;1" dur="12s" repeatCount="indefinite"/>
 </rect>
-<rect class="grid-cell" x="450.5" y="173" width="10" height="10" rx="2" fill="#111111" opacity="1">
+<rect class="grid-cell" x="450.5" y="173" width="10" height="10" rx="2" fill="#cfcfcf" opacity="1">
   <animate attributeName="opacity" values="1;1;0.12;0.12;1;1" keyTimes="0;0.18;0.24;0.58;0.64;1" dur="12s" repeatCount="indefinite"/>
 </rect>
 <rect class="grid-cell" x="450.5" y="186" width="10" height="10" rx="2" fill="#111111" opacity="1">
@@ -682,19 +682,19 @@
 <rect class="grid-cell" x="464" y="108" width="10" height="10" rx="2" fill="#111111" opacity="1">
   <animate attributeName="opacity" values="1;1;0.12;0.12;1;1" keyTimes="0;0.18;0.24;0.58;0.64;1" dur="12s" repeatCount="indefinite"/>
 </rect>
-<rect class="grid-cell" x="464" y="121" width="10" height="10" rx="2" fill="#252525" opacity="1">
+<rect class="grid-cell" x="464" y="121" width="10" height="10" rx="2" fill="#cfcfcf" opacity="1">
   <animate attributeName="opacity" values="1;1;0.12;0.12;1;1" keyTimes="0;0.18;0.24;0.58;0.64;1" dur="12s" repeatCount="indefinite"/>
 </rect>
-<rect class="grid-cell" x="464" y="134" width="10" height="10" rx="2" fill="#111111" opacity="1">
+<rect class="grid-cell" x="464" y="134" width="10" height="10" rx="2" fill="#cfcfcf" opacity="1">
   <animate attributeName="opacity" values="1;1;0.12;0.12;1;1" keyTimes="0;0.18;0.24;0.58;0.64;1" dur="12s" repeatCount="indefinite"/>
 </rect>
-<rect class="grid-cell" x="464" y="147" width="10" height="10" rx="2" fill="#888888" opacity="1">
+<rect class="grid-cell" x="464" y="147" width="10" height="10" rx="2" fill="#cfcfcf" opacity="1">
   <animate attributeName="opacity" values="1;1;0.12;0.12;1;1" keyTimes="0;0.18;0.24;0.58;0.64;1" dur="12s" repeatCount="indefinite"/>
 </rect>
-<rect class="grid-cell" x="464" y="160" width="10" height="10" rx="2" fill="#111111" opacity="1">
+<rect class="grid-cell" x="464" y="160" width="10" height="10" rx="2" fill="#cfcfcf" opacity="1">
   <animate attributeName="opacity" values="1;1;0.12;0.12;1;1" keyTimes="0;0.18;0.24;0.58;0.64;1" dur="12s" repeatCount="indefinite"/>
 </rect>
-<rect class="grid-cell" x="464" y="173" width="10" height="10" rx="2" fill="#252525" opacity="1">
+<rect class="grid-cell" x="464" y="173" width="10" height="10" rx="2" fill="#cfcfcf" opacity="1">
   <animate attributeName="opacity" values="1;1;0.12;0.12;1;1" keyTimes="0;0.18;0.24;0.58;0.64;1" dur="12s" repeatCount="indefinite"/>
 </rect>
 <rect class="grid-cell" x="464" y="186" width="10" height="10" rx="2" fill="#111111" opacity="1">
@@ -703,82 +703,82 @@
 <rect class="grid-cell" x="477.5" y="108" width="10" height="10" rx="2" fill="#111111" opacity="1">
   <animate attributeName="opacity" values="1;1;0.12;0.12;1;1" keyTimes="0;0.18;0.24;0.58;0.64;1" dur="12s" repeatCount="indefinite"/>
 </rect>
-<rect class="grid-cell" x="477.5" y="121" width="10" height="10" rx="2" fill="#555555" opacity="1">
+<rect class="grid-cell" x="477.5" y="121" width="10" height="10" rx="2" fill="#cfcfcf" opacity="1">
   <animate attributeName="opacity" values="1;1;0.12;0.12;1;1" keyTimes="0;0.18;0.24;0.58;0.64;1" dur="12s" repeatCount="indefinite"/>
 </rect>
-<rect class="grid-cell" x="477.5" y="134" width="10" height="10" rx="2" fill="#111111" opacity="1">
+<rect class="grid-cell" x="477.5" y="134" width="10" height="10" rx="2" fill="#cfcfcf" opacity="1">
   <animate attributeName="opacity" values="1;1;0.12;0.12;1;1" keyTimes="0;0.18;0.24;0.58;0.64;1" dur="12s" repeatCount="indefinite"/>
 </rect>
-<rect class="grid-cell" x="477.5" y="147" width="10" height="10" rx="2" fill="#111111" opacity="1">
+<rect class="grid-cell" x="477.5" y="147" width="10" height="10" rx="2" fill="#cfcfcf" opacity="1">
   <animate attributeName="opacity" values="1;1;0.12;0.12;1;1" keyTimes="0;0.18;0.24;0.58;0.64;1" dur="12s" repeatCount="indefinite"/>
 </rect>
-<rect class="grid-cell" x="477.5" y="160" width="10" height="10" rx="2" fill="#252525" opacity="1">
+<rect class="grid-cell" x="477.5" y="160" width="10" height="10" rx="2" fill="#cfcfcf" opacity="1">
   <animate attributeName="opacity" values="1;1;0.12;0.12;1;1" keyTimes="0;0.18;0.24;0.58;0.64;1" dur="12s" repeatCount="indefinite"/>
 </rect>
-<rect class="grid-cell" x="477.5" y="173" width="10" height="10" rx="2" fill="#111111" opacity="1">
+<rect class="grid-cell" x="477.5" y="173" width="10" height="10" rx="2" fill="#cfcfcf" opacity="1">
   <animate attributeName="opacity" values="1;1;0.12;0.12;1;1" keyTimes="0;0.18;0.24;0.58;0.64;1" dur="12s" repeatCount="indefinite"/>
 </rect>
-<rect class="grid-cell" x="477.5" y="186" width="10" height="10" rx="2" fill="#888888" opacity="1">
+<rect class="grid-cell" x="477.5" y="186" width="10" height="10" rx="2" fill="#111111" opacity="1">
   <animate attributeName="opacity" values="1;1;0.12;0.12;1;1" keyTimes="0;0.18;0.24;0.58;0.64;1" dur="12s" repeatCount="indefinite"/>
 </rect>
 <rect class="grid-cell" x="491" y="108" width="10" height="10" rx="2" fill="#111111" opacity="1">
   <animate attributeName="opacity" values="1;1;0.12;0.12;1;1" keyTimes="0;0.18;0.24;0.58;0.64;1" dur="12s" repeatCount="indefinite"/>
 </rect>
-<rect class="grid-cell" x="491" y="121" width="10" height="10" rx="2" fill="#111111" opacity="1">
+<rect class="grid-cell" x="491" y="121" width="10" height="10" rx="2" fill="#cfcfcf" opacity="1">
   <animate attributeName="opacity" values="1;1;0.12;0.12;1;1" keyTimes="0;0.18;0.24;0.58;0.64;1" dur="12s" repeatCount="indefinite"/>
 </rect>
-<rect class="grid-cell" x="491" y="134" width="10" height="10" rx="2" fill="#111111" opacity="1">
+<rect class="grid-cell" x="491" y="134" width="10" height="10" rx="2" fill="#cfcfcf" opacity="1">
   <animate attributeName="opacity" values="1;1;0.12;0.12;1;1" keyTimes="0;0.18;0.24;0.58;0.64;1" dur="12s" repeatCount="indefinite"/>
 </rect>
-<rect class="grid-cell" x="491" y="147" width="10" height="10" rx="2" fill="#111111" opacity="1">
+<rect class="grid-cell" x="491" y="147" width="10" height="10" rx="2" fill="#555555" opacity="1">
   <animate attributeName="opacity" values="1;1;0.12;0.12;1;1" keyTimes="0;0.18;0.24;0.58;0.64;1" dur="12s" repeatCount="indefinite"/>
 </rect>
-<rect class="grid-cell" x="491" y="160" width="10" height="10" rx="2" fill="#555555" opacity="1">
+<rect class="grid-cell" x="491" y="160" width="10" height="10" rx="2" fill="#252525" opacity="1">
   <animate attributeName="opacity" values="1;1;0.12;0.12;1;1" keyTimes="0;0.18;0.24;0.58;0.64;1" dur="12s" repeatCount="indefinite"/>
 </rect>
-<rect class="grid-cell" x="491" y="173" width="10" height="10" rx="2" fill="#111111" opacity="1">
+<rect class="grid-cell" x="491" y="173" width="10" height="10" rx="2" fill="#cfcfcf" opacity="1">
   <animate attributeName="opacity" values="1;1;0.12;0.12;1;1" keyTimes="0;0.18;0.24;0.58;0.64;1" dur="12s" repeatCount="indefinite"/>
 </rect>
 <rect class="grid-cell" x="491" y="186" width="10" height="10" rx="2" fill="#111111" opacity="1">
   <animate attributeName="opacity" values="1;1;0.12;0.12;1;1" keyTimes="0;0.18;0.24;0.58;0.64;1" dur="12s" repeatCount="indefinite"/>
 </rect>
-<rect class="grid-cell" x="504.5" y="108" width="10" height="10" rx="2" fill="#888888" opacity="1">
+<rect class="grid-cell" x="504.5" y="108" width="10" height="10" rx="2" fill="#111111" opacity="1">
   <animate attributeName="opacity" values="1;1;0.12;0.12;1;1" keyTimes="0;0.18;0.24;0.58;0.64;1" dur="12s" repeatCount="indefinite"/>
 </rect>
-<rect class="grid-cell" x="504.5" y="121" width="10" height="10" rx="2" fill="#111111" opacity="1">
+<rect class="grid-cell" x="504.5" y="121" width="10" height="10" rx="2" fill="#cfcfcf" opacity="1">
   <animate attributeName="opacity" values="1;1;0.12;0.12;1;1" keyTimes="0;0.18;0.24;0.58;0.64;1" dur="12s" repeatCount="indefinite"/>
 </rect>
-<rect class="grid-cell" x="504.5" y="134" width="10" height="10" rx="2" fill="#252525" opacity="1">
+<rect class="grid-cell" x="504.5" y="134" width="10" height="10" rx="2" fill="#cfcfcf" opacity="1">
   <animate attributeName="opacity" values="1;1;0.12;0.12;1;1" keyTimes="0;0.18;0.24;0.58;0.64;1" dur="12s" repeatCount="indefinite"/>
 </rect>
-<rect class="grid-cell" x="504.5" y="147" width="10" height="10" rx="2" fill="#111111" opacity="1">
+<rect class="grid-cell" x="504.5" y="147" width="10" height="10" rx="2" fill="#555555" opacity="1">
   <animate attributeName="opacity" values="1;1;0.12;0.12;1;1" keyTimes="0;0.18;0.24;0.58;0.64;1" dur="12s" repeatCount="indefinite"/>
 </rect>
-<rect class="grid-cell" x="504.5" y="160" width="10" height="10" rx="2" fill="#111111" opacity="1">
+<rect class="grid-cell" x="504.5" y="160" width="10" height="10" rx="2" fill="#cfcfcf" opacity="1">
   <animate attributeName="opacity" values="1;1;0.12;0.12;1;1" keyTimes="0;0.18;0.24;0.58;0.64;1" dur="12s" repeatCount="indefinite"/>
 </rect>
-<rect class="grid-cell" x="504.5" y="173" width="10" height="10" rx="2" fill="#111111" opacity="1">
+<rect class="grid-cell" x="504.5" y="173" width="10" height="10" rx="2" fill="#888888" opacity="1">
   <animate attributeName="opacity" values="1;1;0.12;0.12;1;1" keyTimes="0;0.18;0.24;0.58;0.64;1" dur="12s" repeatCount="indefinite"/>
 </rect>
-<rect class="grid-cell" x="504.5" y="186" width="10" height="10" rx="2" fill="#111111" opacity="1">
+<rect class="grid-cell" x="504.5" y="186" width="10" height="10" rx="2" fill="#252525" opacity="1">
   <animate attributeName="opacity" values="1;1;0.12;0.12;1;1" keyTimes="0;0.18;0.24;0.58;0.64;1" dur="12s" repeatCount="indefinite"/>
 </rect>
 <rect class="grid-cell" x="518" y="108" width="10" height="10" rx="2" fill="#111111" opacity="1">
   <animate attributeName="opacity" values="1;1;0.12;0.12;1;1" keyTimes="0;0.18;0.24;0.58;0.64;1" dur="12s" repeatCount="indefinite"/>
 </rect>
-<rect class="grid-cell" x="518" y="121" width="10" height="10" rx="2" fill="#252525" opacity="1">
+<rect class="grid-cell" x="518" y="121" width="10" height="10" rx="2" fill="#555555" opacity="1">
   <animate attributeName="opacity" values="1;1;0.12;0.12;1;1" keyTimes="0;0.18;0.24;0.58;0.64;1" dur="12s" repeatCount="indefinite"/>
 </rect>
-<rect class="grid-cell" x="518" y="134" width="10" height="10" rx="2" fill="#111111" opacity="1">
+<rect class="grid-cell" x="518" y="134" width="10" height="10" rx="2" fill="#555555" opacity="1">
   <animate attributeName="opacity" values="1;1;0.12;0.12;1;1" keyTimes="0;0.18;0.24;0.58;0.64;1" dur="12s" repeatCount="indefinite"/>
 </rect>
-<rect class="grid-cell" x="518" y="147" width="10" height="10" rx="2" fill="#888888" opacity="1">
+<rect class="grid-cell" x="518" y="147" width="10" height="10" rx="2" fill="#cfcfcf" opacity="1">
   <animate attributeName="opacity" values="1;1;0.12;0.12;1;1" keyTimes="0;0.18;0.24;0.58;0.64;1" dur="12s" repeatCount="indefinite"/>
 </rect>
-<rect class="grid-cell" x="518" y="160" width="10" height="10" rx="2" fill="#111111" opacity="1">
+<rect class="grid-cell" x="518" y="160" width="10" height="10" rx="2" fill="#888888" opacity="1">
   <animate attributeName="opacity" values="1;1;0.12;0.12;1;1" keyTimes="0;0.18;0.24;0.58;0.64;1" dur="12s" repeatCount="indefinite"/>
 </rect>
-<rect class="grid-cell" x="518" y="173" width="10" height="10" rx="2" fill="#252525" opacity="1">
+<rect class="grid-cell" x="518" y="173" width="10" height="10" rx="2" fill="#111111" opacity="1">
   <animate attributeName="opacity" values="1;1;0.12;0.12;1;1" keyTimes="0;0.18;0.24;0.58;0.64;1" dur="12s" repeatCount="indefinite"/>
 </rect>
 <rect class="grid-cell" x="518" y="186" width="10" height="10" rx="2" fill="#111111" opacity="1">
@@ -787,37 +787,37 @@
 <rect class="grid-cell" x="531.5" y="108" width="10" height="10" rx="2" fill="#111111" opacity="1">
   <animate attributeName="opacity" values="1;1;0.12;0.12;1;1" keyTimes="0;0.18;0.24;0.58;0.64;1" dur="12s" repeatCount="indefinite"/>
 </rect>
-<rect class="grid-cell" x="531.5" y="121" width="10" height="10" rx="2" fill="#555555" opacity="1">
+<rect class="grid-cell" x="531.5" y="121" width="10" height="10" rx="2" fill="#cfcfcf" opacity="1">
   <animate attributeName="opacity" values="1;1;0.12;0.12;1;1" keyTimes="0;0.18;0.24;0.58;0.64;1" dur="12s" repeatCount="indefinite"/>
 </rect>
-<rect class="grid-cell" x="531.5" y="134" width="10" height="10" rx="2" fill="#111111" opacity="1">
+<rect class="grid-cell" x="531.5" y="134" width="10" height="10" rx="2" fill="#555555" opacity="1">
   <animate attributeName="opacity" values="1;1;0.12;0.12;1;1" keyTimes="0;0.18;0.24;0.58;0.64;1" dur="12s" repeatCount="indefinite"/>
 </rect>
-<rect class="grid-cell" x="531.5" y="147" width="10" height="10" rx="2" fill="#111111" opacity="1">
+<rect class="grid-cell" x="531.5" y="147" width="10" height="10" rx="2" fill="#555555" opacity="1">
   <animate attributeName="opacity" values="1;1;0.12;0.12;1;1" keyTimes="0;0.18;0.24;0.58;0.64;1" dur="12s" repeatCount="indefinite"/>
 </rect>
-<rect class="grid-cell" x="531.5" y="160" width="10" height="10" rx="2" fill="#252525" opacity="1">
+<rect class="grid-cell" x="531.5" y="160" width="10" height="10" rx="2" fill="#111111" opacity="1">
   <animate attributeName="opacity" values="1;1;0.12;0.12;1;1" keyTimes="0;0.18;0.24;0.58;0.64;1" dur="12s" repeatCount="indefinite"/>
 </rect>
 <rect class="grid-cell" x="531.5" y="173" width="10" height="10" rx="2" fill="#111111" opacity="1">
   <animate attributeName="opacity" values="1;1;0.12;0.12;1;1" keyTimes="0;0.18;0.24;0.58;0.64;1" dur="12s" repeatCount="indefinite"/>
 </rect>
-<rect class="grid-cell" x="531.5" y="186" width="10" height="10" rx="2" fill="#888888" opacity="1">
+<rect class="grid-cell" x="531.5" y="186" width="10" height="10" rx="2" fill="#111111" opacity="1">
   <animate attributeName="opacity" values="1;1;0.12;0.12;1;1" keyTimes="0;0.18;0.24;0.58;0.64;1" dur="12s" repeatCount="indefinite"/>
 </rect>
-<rect class="grid-cell" x="545" y="108" width="10" height="10" rx="2" fill="#555555" opacity="1">
+<rect class="grid-cell" x="545" y="108" width="10" height="10" rx="2" fill="#111111" opacity="1">
   <animate attributeName="opacity" values="1;1;0.12;0.12;1;1" keyTimes="0;0.18;0.24;0.58;0.64;1" dur="12s" repeatCount="indefinite"/>
 </rect>
 <rect class="grid-cell" x="545" y="121" width="10" height="10" rx="2" fill="#111111" opacity="1">
   <animate attributeName="opacity" values="1;1;0.12;0.12;1;1" keyTimes="0;0.18;0.24;0.58;0.64;1" dur="12s" repeatCount="indefinite"/>
 </rect>
-<rect class="grid-cell" x="545" y="134" width="10" height="10" rx="2" fill="#111111" opacity="1">
+<rect class="grid-cell" x="545" y="134" width="10" height="10" rx="2" fill="#555555" opacity="1">
   <animate attributeName="opacity" values="1;1;0.12;0.12;1;1" keyTimes="0;0.18;0.24;0.58;0.64;1" dur="12s" repeatCount="indefinite"/>
 </rect>
-<rect class="grid-cell" x="545" y="147" width="10" height="10" rx="2" fill="#111111" opacity="1">
+<rect class="grid-cell" x="545" y="147" width="10" height="10" rx="2" fill="#cfcfcf" opacity="1">
   <animate attributeName="opacity" values="1;1;0.12;0.12;1;1" keyTimes="0;0.18;0.24;0.58;0.64;1" dur="12s" repeatCount="indefinite"/>
 </rect>
-<rect class="grid-cell" x="545" y="160" width="10" height="10" rx="2" fill="#555555" opacity="1">
+<rect class="grid-cell" x="545" y="160" width="10" height="10" rx="2" fill="#cfcfcf" opacity="1">
   <animate attributeName="opacity" values="1;1;0.12;0.12;1;1" keyTimes="0;0.18;0.24;0.58;0.64;1" dur="12s" repeatCount="indefinite"/>
 </rect>
 <rect class="grid-cell" x="545" y="173" width="10" height="10" rx="2" fill="#111111" opacity="1">
@@ -826,22 +826,22 @@
 <rect class="grid-cell" x="545" y="186" width="10" height="10" rx="2" fill="#111111" opacity="1">
   <animate attributeName="opacity" values="1;1;0.12;0.12;1;1" keyTimes="0;0.18;0.24;0.58;0.64;1" dur="12s" repeatCount="indefinite"/>
 </rect>
-<rect class="grid-cell" x="558.5" y="108" width="10" height="10" rx="2" fill="#888888" opacity="1">
+<rect class="grid-cell" x="558.5" y="108" width="10" height="10" rx="2" fill="#111111" opacity="1">
   <animate attributeName="opacity" values="1;1;0.12;0.12;1;1" keyTimes="0;0.18;0.24;0.58;0.64;1" dur="12s" repeatCount="indefinite"/>
 </rect>
-<rect class="grid-cell" x="558.5" y="121" width="10" height="10" rx="2" fill="#111111" opacity="1">
+<rect class="grid-cell" x="558.5" y="121" width="10" height="10" rx="2" fill="#cfcfcf" opacity="1">
   <animate attributeName="opacity" values="1;1;0.12;0.12;1;1" keyTimes="0;0.18;0.24;0.58;0.64;1" dur="12s" repeatCount="indefinite"/>
 </rect>
-<rect class="grid-cell" x="558.5" y="134" width="10" height="10" rx="2" fill="#111111" opacity="1">
+<rect class="grid-cell" x="558.5" y="134" width="10" height="10" rx="2" fill="#cfcfcf" opacity="1">
   <animate attributeName="opacity" values="1;1;0.12;0.12;1;1" keyTimes="0;0.18;0.24;0.58;0.64;1" dur="12s" repeatCount="indefinite"/>
 </rect>
-<rect class="grid-cell" x="558.5" y="147" width="10" height="10" rx="2" fill="#555555" opacity="1">
+<rect class="grid-cell" x="558.5" y="147" width="10" height="10" rx="2" fill="#cfcfcf" opacity="1">
   <animate attributeName="opacity" values="1;1;0.12;0.12;1;1" keyTimes="0;0.18;0.24;0.58;0.64;1" dur="12s" repeatCount="indefinite"/>
 </rect>
-<rect class="grid-cell" x="558.5" y="160" width="10" height="10" rx="2" fill="#111111" opacity="1">
+<rect class="grid-cell" x="558.5" y="160" width="10" height="10" rx="2" fill="#cfcfcf" opacity="1">
   <animate attributeName="opacity" values="1;1;0.12;0.12;1;1" keyTimes="0;0.18;0.24;0.58;0.64;1" dur="12s" repeatCount="indefinite"/>
 </rect>
-<rect class="grid-cell" x="558.5" y="173" width="10" height="10" rx="2" fill="#111111" opacity="1">
+<rect class="grid-cell" x="558.5" y="173" width="10" height="10" rx="2" fill="#555555" opacity="1">
   <animate attributeName="opacity" values="1;1;0.12;0.12;1;1" keyTimes="0;0.18;0.24;0.58;0.64;1" dur="12s" repeatCount="indefinite"/>
 </rect>
 <rect class="grid-cell" x="558.5" y="186" width="10" height="10" rx="2" fill="#111111" opacity="1">
@@ -850,13 +850,13 @@
 <rect class="grid-cell" x="572" y="108" width="10" height="10" rx="2" fill="#111111" opacity="1">
   <animate attributeName="opacity" values="1;1;0.12;0.12;1;1" keyTimes="0;0.18;0.24;0.58;0.64;1" dur="12s" repeatCount="indefinite"/>
 </rect>
-<rect class="grid-cell" x="572" y="121" width="10" height="10" rx="2" fill="#252525" opacity="1">
+<rect class="grid-cell" x="572" y="121" width="10" height="10" rx="2" fill="#111111" opacity="1">
   <animate attributeName="opacity" values="1;1;0.12;0.12;1;1" keyTimes="0;0.18;0.24;0.58;0.64;1" dur="12s" repeatCount="indefinite"/>
 </rect>
-<rect class="grid-cell" x="572" y="134" width="10" height="10" rx="2" fill="#111111" opacity="1">
+<rect class="grid-cell" x="572" y="134" width="10" height="10" rx="2" fill="#555555" opacity="1">
   <animate attributeName="opacity" values="1;1;0.12;0.12;1;1" keyTimes="0;0.18;0.24;0.58;0.64;1" dur="12s" repeatCount="indefinite"/>
 </rect>
-<rect class="grid-cell" x="572" y="147" width="10" height="10" rx="2" fill="#888888" opacity="1">
+<rect class="grid-cell" x="572" y="147" width="10" height="10" rx="2" fill="#111111" opacity="1">
   <animate attributeName="opacity" values="1;1;0.12;0.12;1;1" keyTimes="0;0.18;0.24;0.58;0.64;1" dur="12s" repeatCount="indefinite"/>
 </rect>
 <rect class="grid-cell" x="572" y="160" width="10" height="10" rx="2" fill="#111111" opacity="1">
@@ -865,7 +865,7 @@
 <rect class="grid-cell" x="572" y="173" width="10" height="10" rx="2" fill="#111111" opacity="1">
   <animate attributeName="opacity" values="1;1;0.12;0.12;1;1" keyTimes="0;0.18;0.24;0.58;0.64;1" dur="12s" repeatCount="indefinite"/>
 </rect>
-<rect class="grid-cell" x="572" y="186" width="10" height="10" rx="2" fill="#555555" opacity="1">
+<rect class="grid-cell" x="572" y="186" width="10" height="10" rx="2" fill="#111111" opacity="1">
   <animate attributeName="opacity" values="1;1;0.12;0.12;1;1" keyTimes="0;0.18;0.24;0.58;0.64;1" dur="12s" repeatCount="indefinite"/>
 </rect>
 <rect class="grid-cell" x="585.5" y="108" width="10" height="10" rx="2" fill="#111111" opacity="1">
@@ -880,22 +880,22 @@
 <rect class="grid-cell" x="585.5" y="147" width="10" height="10" rx="2" fill="#111111" opacity="1">
   <animate attributeName="opacity" values="1;1;0.12;0.12;1;1" keyTimes="0;0.18;0.24;0.58;0.64;1" dur="12s" repeatCount="indefinite"/>
 </rect>
-<rect class="grid-cell" x="585.5" y="160" width="10" height="10" rx="2" fill="#252525" opacity="1">
+<rect class="grid-cell" x="585.5" y="160" width="10" height="10" rx="2" fill="#111111" opacity="1">
   <animate attributeName="opacity" values="1;1;0.12;0.12;1;1" keyTimes="0;0.18;0.24;0.58;0.64;1" dur="12s" repeatCount="indefinite"/>
 </rect>
-<rect class="grid-cell" x="585.5" y="173" width="10" height="10" rx="2" fill="#111111" opacity="1">
+<rect class="grid-cell" x="585.5" y="173" width="10" height="10" rx="2" fill="#555555" opacity="1">
   <animate attributeName="opacity" values="1;1;0.12;0.12;1;1" keyTimes="0;0.18;0.24;0.58;0.64;1" dur="12s" repeatCount="indefinite"/>
 </rect>
-<rect class="grid-cell" x="585.5" y="186" width="10" height="10" rx="2" fill="#888888" opacity="1">
+<rect class="grid-cell" x="585.5" y="186" width="10" height="10" rx="2" fill="#111111" opacity="1">
   <animate attributeName="opacity" values="1;1;0.12;0.12;1;1" keyTimes="0;0.18;0.24;0.58;0.64;1" dur="12s" repeatCount="indefinite"/>
 </rect>
-<rect class="grid-cell" x="599" y="108" width="10" height="10" rx="2" fill="#555555" opacity="1">
+<rect class="grid-cell" x="599" y="108" width="10" height="10" rx="2" fill="#111111" opacity="1">
   <animate attributeName="opacity" values="1;1;0.12;0.12;1;1" keyTimes="0;0.18;0.24;0.58;0.64;1" dur="12s" repeatCount="indefinite"/>
 </rect>
-<rect class="grid-cell" x="599" y="121" width="10" height="10" rx="2" fill="#111111" opacity="1">
+<rect class="grid-cell" x="599" y="121" width="10" height="10" rx="2" fill="#252525" opacity="1">
   <animate attributeName="opacity" values="1;1;0.12;0.12;1;1" keyTimes="0;0.18;0.24;0.58;0.64;1" dur="12s" repeatCount="indefinite"/>
 </rect>
-<rect class="grid-cell" x="599" y="134" width="10" height="10" rx="2" fill="#111111" opacity="1">
+<rect class="grid-cell" x="599" y="134" width="10" height="10" rx="2" fill="#555555" opacity="1">
   <animate attributeName="opacity" values="1;1;0.12;0.12;1;1" keyTimes="0;0.18;0.24;0.58;0.64;1" dur="12s" repeatCount="indefinite"/>
 </rect>
 <rect class="grid-cell" x="599" y="147" width="10" height="10" rx="2" fill="#111111" opacity="1">
@@ -910,7 +910,7 @@
 <rect class="grid-cell" x="599" y="186" width="10" height="10" rx="2" fill="#111111" opacity="1">
   <animate attributeName="opacity" values="1;1;0.12;0.12;1;1" keyTimes="0;0.18;0.24;0.58;0.64;1" dur="12s" repeatCount="indefinite"/>
 </rect>
-<rect class="grid-cell" x="612.5" y="108" width="10" height="10" rx="2" fill="#888888" opacity="1">
+<rect class="grid-cell" x="612.5" y="108" width="10" height="10" rx="2" fill="#111111" opacity="1">
   <animate attributeName="opacity" values="1;1;0.12;0.12;1;1" keyTimes="0;0.18;0.24;0.58;0.64;1" dur="12s" repeatCount="indefinite"/>
 </rect>
 <rect class="grid-cell" x="612.5" y="121" width="10" height="10" rx="2" fill="#111111" opacity="1">
@@ -919,7 +919,7 @@
 <rect class="grid-cell" x="612.5" y="134" width="10" height="10" rx="2" fill="#111111" opacity="1">
   <animate attributeName="opacity" values="1;1;0.12;0.12;1;1" keyTimes="0;0.18;0.24;0.58;0.64;1" dur="12s" repeatCount="indefinite"/>
 </rect>
-<rect class="grid-cell" x="612.5" y="147" width="10" height="10" rx="2" fill="#555555" opacity="1">
+<rect class="grid-cell" x="612.5" y="147" width="10" height="10" rx="2" fill="#888888" opacity="1">
   <animate attributeName="opacity" values="1;1;0.12;0.12;1;1" keyTimes="0;0.18;0.24;0.58;0.64;1" dur="12s" repeatCount="indefinite"/>
 </rect>
 <rect class="grid-cell" x="612.5" y="160" width="10" height="10" rx="2" fill="#111111" opacity="1">
@@ -934,79 +934,79 @@
 <rect class="grid-cell" x="626" y="108" width="10" height="10" rx="2" fill="#111111" opacity="1">
   <animate attributeName="opacity" values="1;1;0.12;0.12;1;1" keyTimes="0;0.18;0.24;0.58;0.64;1" dur="12s" repeatCount="indefinite"/>
 </rect>
-<rect class="grid-cell" x="626" y="121" width="10" height="10" rx="2" fill="#252525" opacity="1">
+<rect class="grid-cell" x="626" y="121" width="10" height="10" rx="2" fill="#111111" opacity="1">
   <animate attributeName="opacity" values="1;1;0.12;0.12;1;1" keyTimes="0;0.18;0.24;0.58;0.64;1" dur="12s" repeatCount="indefinite"/>
 </rect>
 <rect class="grid-cell" x="626" y="134" width="10" height="10" rx="2" fill="#111111" opacity="1">
   <animate attributeName="opacity" values="1;1;0.12;0.12;1;1" keyTimes="0;0.18;0.24;0.58;0.64;1" dur="12s" repeatCount="indefinite"/>
 </rect>
-<rect class="grid-cell" x="626" y="147" width="10" height="10" rx="2" fill="#888888" opacity="1">
+<rect class="grid-cell" x="626" y="147" width="10" height="10" rx="2" fill="#111111" opacity="1">
   <animate attributeName="opacity" values="1;1;0.12;0.12;1;1" keyTimes="0;0.18;0.24;0.58;0.64;1" dur="12s" repeatCount="indefinite"/>
 </rect>
 <rect class="grid-cell" x="626" y="160" width="10" height="10" rx="2" fill="#111111" opacity="1">
   <animate attributeName="opacity" values="1;1;0.12;0.12;1;1" keyTimes="0;0.18;0.24;0.58;0.64;1" dur="12s" repeatCount="indefinite"/>
 </rect>
-<rect class="grid-cell" x="626" y="173" width="10" height="10" rx="2" fill="#111111" opacity="1">
+<rect class="grid-cell" x="626" y="173" width="10" height="10" rx="2" fill="#cfcfcf" opacity="1">
   <animate attributeName="opacity" values="1;1;0.12;0.12;1;1" keyTimes="0;0.18;0.24;0.58;0.64;1" dur="12s" repeatCount="indefinite"/>
 </rect>
-<rect class="grid-cell" x="626" y="186" width="10" height="10" rx="2" fill="#555555" opacity="1">
+<rect class="grid-cell" x="626" y="186" width="10" height="10" rx="2" fill="#111111" opacity="1">
   <animate attributeName="opacity" values="1;1;0.12;0.12;1;1" keyTimes="0;0.18;0.24;0.58;0.64;1" dur="12s" repeatCount="indefinite"/>
 </rect>
 <rect class="grid-cell" x="639.5" y="108" width="10" height="10" rx="2" fill="#111111" opacity="1">
   <animate attributeName="opacity" values="1;1;0.12;0.12;1;1" keyTimes="0;0.18;0.24;0.58;0.64;1" dur="12s" repeatCount="indefinite"/>
 </rect>
-<rect class="grid-cell" x="639.5" y="121" width="10" height="10" rx="2" fill="#111111" opacity="1">
+<rect class="grid-cell" x="639.5" y="121" width="10" height="10" rx="2" fill="#cfcfcf" opacity="1">
   <animate attributeName="opacity" values="1;1;0.12;0.12;1;1" keyTimes="0;0.18;0.24;0.58;0.64;1" dur="12s" repeatCount="indefinite"/>
 </rect>
 <rect class="grid-cell" x="639.5" y="134" width="10" height="10" rx="2" fill="#888888" opacity="1">
   <animate attributeName="opacity" values="1;1;0.12;0.12;1;1" keyTimes="0;0.18;0.24;0.58;0.64;1" dur="12s" repeatCount="indefinite"/>
 </rect>
-<rect class="grid-cell" x="639.5" y="147" width="10" height="10" rx="2" fill="#111111" opacity="1">
+<rect class="grid-cell" x="639.5" y="147" width="10" height="10" rx="2" fill="#cfcfcf" opacity="1">
   <animate attributeName="opacity" values="1;1;0.12;0.12;1;1" keyTimes="0;0.18;0.24;0.58;0.64;1" dur="12s" repeatCount="indefinite"/>
 </rect>
-<rect class="grid-cell" x="639.5" y="160" width="10" height="10" rx="2" fill="#252525" opacity="1">
+<rect class="grid-cell" x="639.5" y="160" width="10" height="10" rx="2" fill="#555555" opacity="1">
   <animate attributeName="opacity" values="1;1;0.12;0.12;1;1" keyTimes="0;0.18;0.24;0.58;0.64;1" dur="12s" repeatCount="indefinite"/>
 </rect>
-<rect class="grid-cell" x="639.5" y="173" width="10" height="10" rx="2" fill="#111111" opacity="1">
+<rect class="grid-cell" x="639.5" y="173" width="10" height="10" rx="2" fill="#cfcfcf" opacity="1">
   <animate attributeName="opacity" values="1;1;0.12;0.12;1;1" keyTimes="0;0.18;0.24;0.58;0.64;1" dur="12s" repeatCount="indefinite"/>
 </rect>
-<rect class="grid-cell" x="639.5" y="186" width="10" height="10" rx="2" fill="#888888" opacity="1">
+<rect class="grid-cell" x="639.5" y="186" width="10" height="10" rx="2" fill="#111111" opacity="1">
   <animate attributeName="opacity" values="1;1;0.12;0.12;1;1" keyTimes="0;0.18;0.24;0.58;0.64;1" dur="12s" repeatCount="indefinite"/>
 </rect>
-<rect class="grid-cell" x="653" y="108" width="10" height="10" rx="2" fill="#555555" opacity="1">
+<rect class="grid-cell" x="653" y="108" width="10" height="10" rx="2" fill="#111111" opacity="1">
   <animate attributeName="opacity" values="1;1;0.12;0.12;1;1" keyTimes="0;0.18;0.24;0.58;0.64;1" dur="12s" repeatCount="indefinite"/>
 </rect>
 <rect class="grid-cell" x="653" y="121" width="10" height="10" rx="2" fill="#111111" opacity="1">
   <animate attributeName="opacity" values="1;1;0.12;0.12;1;1" keyTimes="0;0.18;0.24;0.58;0.64;1" dur="12s" repeatCount="indefinite"/>
 </rect>
-<rect class="grid-cell" x="653" y="134" width="10" height="10" rx="2" fill="#111111" opacity="1">
+<rect class="grid-cell" x="653" y="134" width="10" height="10" rx="2" fill="#555555" opacity="1">
   <animate attributeName="opacity" values="1;1;0.12;0.12;1;1" keyTimes="0;0.18;0.24;0.58;0.64;1" dur="12s" repeatCount="indefinite"/>
 </rect>
-<rect class="grid-cell" x="653" y="147" width="10" height="10" rx="2" fill="#111111" opacity="1">
+<rect class="grid-cell" x="653" y="147" width="10" height="10" rx="2" fill="#555555" opacity="1">
   <animate attributeName="opacity" values="1;1;0.12;0.12;1;1" keyTimes="0;0.18;0.24;0.58;0.64;1" dur="12s" repeatCount="indefinite"/>
 </rect>
-<rect class="grid-cell" x="653" y="160" width="10" height="10" rx="2" fill="#111111" opacity="1">
+<rect class="grid-cell" x="653" y="160" width="10" height="10" rx="2" fill="#555555" opacity="1">
   <animate attributeName="opacity" values="1;1;0.12;0.12;1;1" keyTimes="0;0.18;0.24;0.58;0.64;1" dur="12s" repeatCount="indefinite"/>
 </rect>
-<rect class="grid-cell" x="653" y="173" width="10" height="10" rx="2" fill="#888888" opacity="1">
+<rect class="grid-cell" x="653" y="173" width="10" height="10" rx="2" fill="#555555" opacity="1">
   <animate attributeName="opacity" values="1;1;0.12;0.12;1;1" keyTimes="0;0.18;0.24;0.58;0.64;1" dur="12s" repeatCount="indefinite"/>
 </rect>
 <rect class="grid-cell" x="653" y="186" width="10" height="10" rx="2" fill="#111111" opacity="1">
   <animate attributeName="opacity" values="1;1;0.12;0.12;1;1" keyTimes="0;0.18;0.24;0.58;0.64;1" dur="12s" repeatCount="indefinite"/>
 </rect>
-<rect class="grid-cell" x="666.5" y="108" width="10" height="10" rx="2" fill="#888888" opacity="1">
+<rect class="grid-cell" x="666.5" y="108" width="10" height="10" rx="2" fill="#111111" opacity="1">
   <animate attributeName="opacity" values="1;1;0.12;0.12;1;1" keyTimes="0;0.18;0.24;0.58;0.64;1" dur="12s" repeatCount="indefinite"/>
 </rect>
-<rect class="grid-cell" x="666.5" y="121" width="10" height="10" rx="2" fill="#111111" opacity="1">
+<rect class="grid-cell" x="666.5" y="121" width="10" height="10" rx="2" fill="#cfcfcf" opacity="1">
   <animate attributeName="opacity" values="1;1;0.12;0.12;1;1" keyTimes="0;0.18;0.24;0.58;0.64;1" dur="12s" repeatCount="indefinite"/>
 </rect>
-<rect class="grid-cell" x="666.5" y="134" width="10" height="10" rx="2" fill="#111111" opacity="1">
+<rect class="grid-cell" x="666.5" y="134" width="10" height="10" rx="2" fill="#888888" opacity="1">
   <animate attributeName="opacity" values="1;1;0.12;0.12;1;1" keyTimes="0;0.18;0.24;0.58;0.64;1" dur="12s" repeatCount="indefinite"/>
 </rect>
-<rect class="grid-cell" x="666.5" y="147" width="10" height="10" rx="2" fill="#555555" opacity="1">
+<rect class="grid-cell" x="666.5" y="147" width="10" height="10" rx="2" fill="#888888" opacity="1">
   <animate attributeName="opacity" values="1;1;0.12;0.12;1;1" keyTimes="0;0.18;0.24;0.58;0.64;1" dur="12s" repeatCount="indefinite"/>
 </rect>
-<rect class="grid-cell" x="666.5" y="160" width="10" height="10" rx="2" fill="#111111" opacity="1">
+<rect class="grid-cell" x="666.5" y="160" width="10" height="10" rx="2" fill="#888888" opacity="1">
   <animate attributeName="opacity" values="1;1;0.12;0.12;1;1" keyTimes="0;0.18;0.24;0.58;0.64;1" dur="12s" repeatCount="indefinite"/>
 </rect>
 <rect class="grid-cell" x="666.5" y="173" width="10" height="10" rx="2" fill="#111111" opacity="1">
@@ -1018,13 +1018,13 @@
 <rect class="grid-cell" x="680" y="108" width="10" height="10" rx="2" fill="#111111" opacity="1">
   <animate attributeName="opacity" values="1;1;0.12;0.12;1;1" keyTimes="0;0.18;0.24;0.58;0.64;1" dur="12s" repeatCount="indefinite"/>
 </rect>
-<rect class="grid-cell" x="680" y="121" width="10" height="10" rx="2" fill="#252525" opacity="1">
+<rect class="grid-cell" x="680" y="121" width="10" height="10" rx="2" fill="#cfcfcf" opacity="1">
   <animate attributeName="opacity" values="1;1;0.12;0.12;1;1" keyTimes="0;0.18;0.24;0.58;0.64;1" dur="12s" repeatCount="indefinite"/>
 </rect>
-<rect class="grid-cell" x="680" y="134" width="10" height="10" rx="2" fill="#111111" opacity="1">
+<rect class="grid-cell" x="680" y="134" width="10" height="10" rx="2" fill="#cfcfcf" opacity="1">
   <animate attributeName="opacity" values="1;1;0.12;0.12;1;1" keyTimes="0;0.18;0.24;0.58;0.64;1" dur="12s" repeatCount="indefinite"/>
 </rect>
-<rect class="grid-cell" x="680" y="147" width="10" height="10" rx="2" fill="#888888" opacity="1">
+<rect class="grid-cell" x="680" y="147" width="10" height="10" rx="2" fill="#cfcfcf" opacity="1">
   <animate attributeName="opacity" values="1;1;0.12;0.12;1;1" keyTimes="0;0.18;0.24;0.58;0.64;1" dur="12s" repeatCount="indefinite"/>
 </rect>
 <rect class="grid-cell" x="680" y="160" width="10" height="10" rx="2" fill="#111111" opacity="1">
@@ -1033,46 +1033,46 @@
 <rect class="grid-cell" x="680" y="173" width="10" height="10" rx="2" fill="#111111" opacity="1">
   <animate attributeName="opacity" values="1;1;0.12;0.12;1;1" keyTimes="0;0.18;0.24;0.58;0.64;1" dur="12s" repeatCount="indefinite"/>
 </rect>
-<rect class="grid-cell" x="680" y="186" width="10" height="10" rx="2" fill="#555555" opacity="1">
+<rect class="grid-cell" x="680" y="186" width="10" height="10" rx="2" fill="#111111" opacity="1">
   <animate attributeName="opacity" values="1;1;0.12;0.12;1;1" keyTimes="0;0.18;0.24;0.58;0.64;1" dur="12s" repeatCount="indefinite"/>
 </rect>
 <rect class="grid-cell" x="693.5" y="108" width="10" height="10" rx="2" fill="#111111" opacity="1">
   <animate attributeName="opacity" values="1;1;0.12;0.12;1;1" keyTimes="0;0.18;0.24;0.58;0.64;1" dur="12s" repeatCount="indefinite"/>
 </rect>
-<rect class="grid-cell" x="693.5" y="121" width="10" height="10" rx="2" fill="#111111" opacity="1">
+<rect class="grid-cell" x="693.5" y="121" width="10" height="10" rx="2" fill="#252525" opacity="1">
   <animate attributeName="opacity" values="1;1;0.12;0.12;1;1" keyTimes="0;0.18;0.24;0.58;0.64;1" dur="12s" repeatCount="indefinite"/>
 </rect>
-<rect class="grid-cell" x="693.5" y="134" width="10" height="10" rx="2" fill="#888888" opacity="1">
+<rect class="grid-cell" x="693.5" y="134" width="10" height="10" rx="2" fill="#cfcfcf" opacity="1">
   <animate attributeName="opacity" values="1;1;0.12;0.12;1;1" keyTimes="0;0.18;0.24;0.58;0.64;1" dur="12s" repeatCount="indefinite"/>
 </rect>
-<rect class="grid-cell" x="693.5" y="147" width="10" height="10" rx="2" fill="#111111" opacity="1">
+<rect class="grid-cell" x="693.5" y="147" width="10" height="10" rx="2" fill="#cfcfcf" opacity="1">
   <animate attributeName="opacity" values="1;1;0.12;0.12;1;1" keyTimes="0;0.18;0.24;0.58;0.64;1" dur="12s" repeatCount="indefinite"/>
 </rect>
-<rect class="grid-cell" x="693.5" y="160" width="10" height="10" rx="2" fill="#252525" opacity="1">
+<rect class="grid-cell" x="693.5" y="160" width="10" height="10" rx="2" fill="#cfcfcf" opacity="1">
   <animate attributeName="opacity" values="1;1;0.12;0.12;1;1" keyTimes="0;0.18;0.24;0.58;0.64;1" dur="12s" repeatCount="indefinite"/>
 </rect>
-<rect class="grid-cell" x="693.5" y="173" width="10" height="10" rx="2" fill="#111111" opacity="1">
+<rect class="grid-cell" x="693.5" y="173" width="10" height="10" rx="2" fill="#cfcfcf" opacity="1">
   <animate attributeName="opacity" values="1;1;0.12;0.12;1;1" keyTimes="0;0.18;0.24;0.58;0.64;1" dur="12s" repeatCount="indefinite"/>
 </rect>
-<rect class="grid-cell" x="693.5" y="186" width="10" height="10" rx="2" fill="#888888" opacity="1">
+<rect class="grid-cell" x="693.5" y="186" width="10" height="10" rx="2" fill="#111111" opacity="1">
   <animate attributeName="opacity" values="1;1;0.12;0.12;1;1" keyTimes="0;0.18;0.24;0.58;0.64;1" dur="12s" repeatCount="indefinite"/>
 </rect>
-<rect class="grid-cell" x="707" y="108" width="10" height="10" rx="2" fill="#555555" opacity="1">
+<rect class="grid-cell" x="707" y="108" width="10" height="10" rx="2" fill="#111111" opacity="1">
   <animate attributeName="opacity" values="1;1;0.12;0.12;1;1" keyTimes="0;0.18;0.24;0.58;0.64;1" dur="12s" repeatCount="indefinite"/>
 </rect>
-<rect class="grid-cell" x="707" y="121" width="10" height="10" rx="2" fill="#111111" opacity="1">
+<rect class="grid-cell" x="707" y="121" width="10" height="10" rx="2" fill="#252525" opacity="1">
   <animate attributeName="opacity" values="1;1;0.12;0.12;1;1" keyTimes="0;0.18;0.24;0.58;0.64;1" dur="12s" repeatCount="indefinite"/>
 </rect>
-<rect class="grid-cell" x="707" y="134" width="10" height="10" rx="2" fill="#111111" opacity="1">
+<rect class="grid-cell" x="707" y="134" width="10" height="10" rx="2" fill="#555555" opacity="1">
   <animate attributeName="opacity" values="1;1;0.12;0.12;1;1" keyTimes="0;0.18;0.24;0.58;0.64;1" dur="12s" repeatCount="indefinite"/>
 </rect>
-<rect class="grid-cell" x="707" y="147" width="10" height="10" rx="2" fill="#111111" opacity="1">
+<rect class="grid-cell" x="707" y="147" width="10" height="10" rx="2" fill="#cfcfcf" opacity="1">
   <animate attributeName="opacity" values="1;1;0.12;0.12;1;1" keyTimes="0;0.18;0.24;0.58;0.64;1" dur="12s" repeatCount="indefinite"/>
 </rect>
-<rect class="grid-cell" x="707" y="160" width="10" height="10" rx="2" fill="#111111" opacity="1">
+<rect class="grid-cell" x="707" y="160" width="10" height="10" rx="2" fill="#cfcfcf" opacity="1">
   <animate attributeName="opacity" values="1;1;0.12;0.12;1;1" keyTimes="0;0.18;0.24;0.58;0.64;1" dur="12s" repeatCount="indefinite"/>
 </rect>
-<rect class="grid-cell" x="707" y="173" width="10" height="10" rx="2" fill="#888888" opacity="1">
+<rect class="grid-cell" x="707" y="173" width="10" height="10" rx="2" fill="#555555" opacity="1">
   <animate attributeName="opacity" values="1;1;0.12;0.12;1;1" keyTimes="0;0.18;0.24;0.58;0.64;1" dur="12s" repeatCount="indefinite"/>
 </rect>
 <rect class="grid-cell" x="707" y="186" width="10" height="10" rx="2" fill="#111111" opacity="1">
@@ -1081,19 +1081,19 @@
 <rect class="grid-cell" x="720.5" y="108" width="10" height="10" rx="2" fill="#111111" opacity="1">
   <animate attributeName="opacity" values="1;1;0.12;0.12;1;1" keyTimes="0;0.18;0.24;0.58;0.64;1" dur="12s" repeatCount="indefinite"/>
 </rect>
-<rect class="grid-cell" x="720.5" y="121" width="10" height="10" rx="2" fill="#111111" opacity="1">
+<rect class="grid-cell" x="720.5" y="121" width="10" height="10" rx="2" fill="#cfcfcf" opacity="1">
   <animate attributeName="opacity" values="1;1;0.12;0.12;1;1" keyTimes="0;0.18;0.24;0.58;0.64;1" dur="12s" repeatCount="indefinite"/>
 </rect>
-<rect class="grid-cell" x="720.5" y="134" width="10" height="10" rx="2" fill="#111111" opacity="1">
+<rect class="grid-cell" x="720.5" y="134" width="10" height="10" rx="2" fill="#555555" opacity="1">
   <animate attributeName="opacity" values="1;1;0.12;0.12;1;1" keyTimes="0;0.18;0.24;0.58;0.64;1" dur="12s" repeatCount="indefinite"/>
 </rect>
-<rect class="grid-cell" x="720.5" y="147" width="10" height="10" rx="2" fill="#555555" opacity="1">
+<rect class="grid-cell" x="720.5" y="147" width="10" height="10" rx="2" fill="#888888" opacity="1">
   <animate attributeName="opacity" values="1;1;0.12;0.12;1;1" keyTimes="0;0.18;0.24;0.58;0.64;1" dur="12s" repeatCount="indefinite"/>
 </rect>
-<rect class="grid-cell" x="720.5" y="160" width="10" height="10" rx="2" fill="#111111" opacity="1">
+<rect class="grid-cell" x="720.5" y="160" width="10" height="10" rx="2" fill="#cfcfcf" opacity="1">
   <animate attributeName="opacity" values="1;1;0.12;0.12;1;1" keyTimes="0;0.18;0.24;0.58;0.64;1" dur="12s" repeatCount="indefinite"/>
 </rect>
-<rect class="grid-cell" x="720.5" y="173" width="10" height="10" rx="2" fill="#111111" opacity="1">
+<rect class="grid-cell" x="720.5" y="173" width="10" height="10" rx="2" fill="#252525" opacity="1">
   <animate attributeName="opacity" values="1;1;0.12;0.12;1;1" keyTimes="0;0.18;0.24;0.58;0.64;1" dur="12s" repeatCount="indefinite"/>
 </rect>
 <rect class="grid-cell" x="720.5" y="186" width="10" height="10" rx="2" fill="#111111" opacity="1">
@@ -1102,13 +1102,13 @@
 <rect class="grid-cell" x="734" y="108" width="10" height="10" rx="2" fill="#111111" opacity="1">
   <animate attributeName="opacity" values="1;1;0.12;0.12;1;1" keyTimes="0;0.18;0.24;0.58;0.64;1" dur="12s" repeatCount="indefinite"/>
 </rect>
-<rect class="grid-cell" x="734" y="121" width="10" height="10" rx="2" fill="#252525" opacity="1">
+<rect class="grid-cell" x="734" y="121" width="10" height="10" rx="2" fill="#cfcfcf" opacity="1">
   <animate attributeName="opacity" values="1;1;0.12;0.12;1;1" keyTimes="0;0.18;0.24;0.58;0.64;1" dur="12s" repeatCount="indefinite"/>
 </rect>
-<rect class="grid-cell" x="734" y="134" width="10" height="10" rx="2" fill="#111111" opacity="1">
+<rect class="grid-cell" x="734" y="134" width="10" height="10" rx="2" fill="#cfcfcf" opacity="1">
   <animate attributeName="opacity" values="1;1;0.12;0.12;1;1" keyTimes="0;0.18;0.24;0.58;0.64;1" dur="12s" repeatCount="indefinite"/>
 </rect>
-<rect class="grid-cell" x="734" y="147" width="10" height="10" rx="2" fill="#111111" opacity="1">
+<rect class="grid-cell" x="734" y="147" width="10" height="10" rx="2" fill="#cfcfcf" opacity="1">
   <animate attributeName="opacity" values="1;1;0.12;0.12;1;1" keyTimes="0;0.18;0.24;0.58;0.64;1" dur="12s" repeatCount="indefinite"/>
 </rect>
 <rect class="grid-cell" x="734" y="160" width="10" height="10" rx="2" fill="#111111" opacity="1">
@@ -1768,6 +1768,6 @@
   <animateTransform attributeName="transform" type="translate" values="734 186;734 186;733 178;733 178;734 186;734 186" keyTimes="0;0.18;0.24;0.58;0.64;1" dur="12s" repeatCount="indefinite"/>
   <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.18;0.24;0.58;0.64;1" dur="12s" repeatCount="indefinite"/>
 </rect>
-<text x="32" y="215" font-size="11" fill="#9c9c9c" font-weight="400" >Atividade em atualização</text>
+<text x="32" y="215" font-size="11" fill="#9c9c9c" font-weight="400" >Contribuições dos últimos 12 meses</text>
 
 </svg>
