@@ -4,7 +4,7 @@
 
 <text x="32" y="41" font-size="12" fill="#9c9c9c" font-weight="700" >02 / ATIVIDADE</text>
 <text x="32" y="76" font-size="25" fill="#f4f4f4" font-weight="700" >Commits no GitHub</text>
-<text x="768" y="77" font-size="31" fill="#e6e6e6" font-weight="700" text-anchor="end">109</text>
+<text x="768" y="77" font-size="31" fill="#e6e6e6" font-weight="700" text-anchor="end">111</text>
 <line x1="32" y1="94" x2="768" y2="94" stroke="#282828"/>
 
 <rect class="grid-cell" x="32" y="108" width="10" height="10" rx="2" fill="#111111" opacity="1">
@@ -1111,7 +1111,7 @@
 <rect class="grid-cell" x="734" y="147" width="10" height="10" rx="2" fill="#cfcfcf" opacity="1">
   <animate attributeName="opacity" values="1;1;0.12;0.12;1;1" keyTimes="0;0.18;0.24;0.58;0.64;1" dur="12s" repeatCount="indefinite"/>
 </rect>
-<rect class="grid-cell" x="734" y="160" width="10" height="10" rx="2" fill="#555555" opacity="1">
+<rect class="grid-cell" x="734" y="160" width="10" height="10" rx="2" fill="#cfcfcf" opacity="1">
   <animate attributeName="opacity" values="1;1;0.12;0.12;1;1" keyTimes="0;0.18;0.24;0.58;0.64;1" dur="12s" repeatCount="indefinite"/>
 </rect>
 <rect class="grid-cell" x="734" y="173" width="10" height="10" rx="2" fill="#111111" opacity="1">
