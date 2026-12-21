@@ -1102,7 +1102,7 @@
 <rect class="grid-cell" x="734" y="108" width="10" height="10" rx="2" fill="#111111" opacity="1">
   <animate attributeName="opacity" values="1;1;0.12;0.12;1;1" keyTimes="0;0.18;0.24;0.58;0.64;1" dur="12s" repeatCount="indefinite"/>
 </rect>
-<rect class="grid-cell" x="734" y="121" width="10" height="10" rx="2" fill="#252525" opacity="1">
+<rect class="grid-cell" x="734" y="121" width="10" height="10" rx="2" fill="#111111" opacity="1">
   <animate attributeName="opacity" values="1;1;0.12;0.12;1;1" keyTimes="0;0.18;0.24;0.58;0.64;1" dur="12s" repeatCount="indefinite"/>
 </rect>
 <rect class="grid-cell" x="734" y="134" width="10" height="10" rx="2" fill="#111111" opacity="1">
